@@ -6,7 +6,7 @@ import { guideSchema, localizedPath, type ToolGuide as Guide } from "../seo/guid
 import { sitePath } from "../seo/site-links";
 import ToolGuide from "../seo/ToolGuide";
 import FeedbackForm from "../shared/FeedbackForm";
-import { FEEDBACK_ENDPOINT } from "../../lib/free-tools-host";
+import { FEEDBACK_ENDPOINT, VisitCount } from "../../lib/free-tools-host";
 import ShareButton from "../shared/ShareButton";
 import { ToolIcon } from "../shared/toolIcons";
 import { ToolChrome, type ToolSlots } from "../shared/chrome";
@@ -221,6 +221,7 @@ export default function ToolPage({
                   </a>
                 )}
               </nav>
+              <VisitCount fr={fr} className="mt-6 text-neutral-600!" />
             </div>
           </aside>
         </Dialog>
