@@ -1983,6 +1983,18 @@
     .pdfw-grid.is-row .pdfw-tools button:last-child {
       display: none;
     }
+    /* Site fixes (2026-11-30): turn and delete were 22 px squares on the thumbnail. They sit under it now, each
+       36 x 44 px, the height every other phone control has. */
+    .pdfw-grid.is-row .pdfw-tools {
+      position: static;
+      justify-content: center;
+      gap: 0;
+      margin-top: 4px;
+    }
+    .ws-stage .pdfw-grid.is-row .pdfw-tools button {
+      width: 36px;
+      min-height: 44px;
+    }
     .pw-mini {
       display: grid;
       gap: 0.1rem;
