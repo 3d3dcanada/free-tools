@@ -21,7 +21,7 @@ export default {
       heading: "Understand the cylinder calculation",
       paragraphs: [
         "Filament cross-section is calculated as pi multiplied by half the diameter squared. Multiplying that area by length gives volume; multiplying volume by density gives mass. With diameter in millimetres and length in metres, the numerical area-times-length result is cubic centimetres. The conversion then reverses the same relationship when grams are known and metres are the quantity you want to estimate.",
-        "For the example inputs of 100 metres, 1.75 millimetres and 1.24 grams per cubic centimetre, the estimated mass is about 298.25 grams. At 25 currency units per kilogram, that material costs about 7.46. These are consequences of the entered numbers, not a claim that every spool labelled with a particular polymer has that density or usable length. Retain the assumptions when comparing estimates.",
+        "For the example inputs of 100 metres, 1.75 millimetres and 1.24 grams per cubic centimetre, the estimated mass is about 298.25 grams. At 25 currency units per kilogram, that material costs about 7.46. These follow from the entered numbers; not every spool labelled with a particular polymer has that density or usable length. Retain the assumptions when comparing estimates.",
       ],
     },
     {

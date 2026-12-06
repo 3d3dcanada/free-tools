@@ -21,7 +21,7 @@ export default {
       heading: "Comprendre le calcul d’un cylindre",
       paragraphs: [
         "La section du filament vaut pi multiplié par le carré de son demi-diamètre. Cette section multipliée par la longueur donne le volume, puis la densité permet d’obtenir la masse. Avec le diamètre en millimètres et la longueur en mètres, la valeur numérique section-longueur correspond à des centimètres cubes. Le mode inverse reprend la même relation lorsque les grammes sont connus et que les mètres sont recherchés.",
-        "Avec les exemples de 100 mètres, 1,75 millimètre et 1,24 gramme par centimètre cube, la masse estimée est d’environ 298,25 grammes. À 25 unités monétaires par kilogramme, la matière coûte environ 7,46. Ces résultats viennent des nombres saisis, sans affirmer que toutes les bobines d’une même famille de polymère possèdent cette densité ou cette longueur utile. Gardez les hypothèses pour comparer les estimations.",
+        "Avec les exemples de 100 mètres, 1,75 millimètre et 1,24 gramme par centimètre cube, la masse estimée est d’environ 298,25 grammes. À 25 unités monétaires par kilogramme, la matière coûte environ 7,46. Ces résultats viennent des nombres saisis; toutes les bobines d’une même famille de polymère ne possèdent pas cette densité ou cette longueur utile. Gardez les hypothèses pour comparer les estimations.",
       ],
     },
     {

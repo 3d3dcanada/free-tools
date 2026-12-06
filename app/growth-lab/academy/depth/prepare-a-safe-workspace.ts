@@ -3,7 +3,7 @@ export default [
   {
     title: "Map the work before switching on",
     paragraphs: [
-      "Walk through loading filament, starting a job, observing it, stopping a failure and removing the cooled part. Each activity uses different space and may expose you to different hazards. Mark the moving envelope and hot surfaces on a simple room sketch. Include the route a person takes to the stop control and the place where a removed plate will rest. This is preparation, not a claim that a sketch certifies a workspace. The exact printer handbook and the rules of your home, school or workshop remain the starting points.",
+      "Walk through loading filament, starting a job, observing it, stopping a failure and removing the cooled part. Each activity uses different space and may expose you to different hazards. Mark the moving envelope and hot surfaces on a simple room sketch. Include the route a person takes to the stop control and the place where a removed plate will rest. This is preparation; a sketch does not certify a workspace. The exact printer handbook and the rules of your home, school or workshop remain the starting points.",
       "Look beyond the machine's footprint. Loose packaging can obstruct movement; stored filament can block access; a cord can become a trip or damage point. Check the specified supporting surface, electrical supply and clearances without improvising modifications. Keep children, pets and bystanders outside the operating area. Identify who is allowed to start or stop the machine and who can help if equipment behaves abnormally. A shared workshop needs an agreed response, because a label that only one person understands is a weak control when that person is absent.",
     ],
     sources: ["safety", "bates"],

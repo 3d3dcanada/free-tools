@@ -28,7 +28,7 @@ export default {
       heading: "Use charts and images with a purpose",
       paragraphs: [
         "A bar chart compares categories, a line chart can show a sequence, and a pie chart describes parts of a meaningful whole. Check whether a chart makes the relationship clearer than a single number or a small table. Keep category labels legible and use a consistent unit. Do not mix revenue, user counts and percentages on an unexplained scale simply because the editor accepts numeric inputs.",
-        "An image should demonstrate something the copy cannot show as quickly. Crop around the relevant object or action, then check the focal point in the final slide layout. Avoid using an attractive picture as evidence of a product you have not built. The empty image prompt is an invitation to add a relevant asset, not a claim that stock content or generated art has been supplied.",
+        "An image should demonstrate something the copy cannot show as quickly. Crop around the relevant object or action, then check the focal point in the final slide layout. Avoid using an attractive picture as evidence of a product you have not built. The empty image prompt is an invitation to add a relevant asset; no stock content or generated art has been supplied.",
       ],
     },
     {

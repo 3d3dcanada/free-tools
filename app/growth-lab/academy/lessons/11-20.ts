@@ -12,7 +12,7 @@ export default [
       "Use the PLA profile supported by your printer and spool maker. Keep the setup consistent while learning to read surfaces and dimensions.",
       "Write what the prototype must answer: appearance, space, assembly access or a rough fit. Do not quietly turn that question into a service-load test.",
       "Mark the sample as a prototype. If the finished job needs heat, weather or repeated loading, select and test the intended material separately.",
-      "Apply 3D3D's house policy: PLA for prototypes and learning; customer parts in PETG or a more suitable material. This is a shop choice, not a claim that all PLA objects are useless.",
+      "Apply 3D3D's house policy: PLA for prototypes and learning; customer parts in PETG or a more suitable material. This is a shop choice; PLA objects are not useless.",
     ],
     diagram: {
       labels: ["Prototype question", "PLA learning sample", "Qualified final material"],
