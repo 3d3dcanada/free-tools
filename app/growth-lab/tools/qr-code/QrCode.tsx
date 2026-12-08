@@ -528,7 +528,7 @@ export default function QrCode({ intent }: { intent?: QrKind }) {
               </p>
             )}
             {issue && (
-              <p role="alert" className="notice">
+              <p role="alert" className="notice" id="export-why" tabIndex={-1}>
                 {tr(issue)}
               </p>
             )}
@@ -540,7 +540,7 @@ export default function QrCode({ intent }: { intent?: QrKind }) {
           </div>
           <div className="output-actions">
             <ExportBar
-              disabled={!!issue}
+              why={issue ? tr(issue) : ""}
               actions={{
                 ...Object.fromEntries(
                   ["svg", "png", "pdf", "eps"].map((k) => [

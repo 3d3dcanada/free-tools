@@ -742,7 +742,7 @@ export default function InvoiceGenerator({
               <p className="invoice-notes">{b.notes}</p>
             </article>
             {problem && (
-              <p role="alert" className="notice">
+              <p role="alert" className="notice" id="export-why" tabIndex={-1}>
                 {tr(problem)}
               </p>
             )}
@@ -754,7 +754,7 @@ export default function InvoiceGenerator({
           </div>
           <div className="output-actions">
             <ExportBar
-              disabled={!!problem}
+              why={problem ? tr(problem) : ""}
               actions={{
                 "Download PDF": async () => {
                   const { invoicePdf } = await import("./export");

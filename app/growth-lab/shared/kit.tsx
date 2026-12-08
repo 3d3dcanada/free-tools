@@ -216,10 +216,14 @@ export function ExportBar({
   actions,
   disabled = false,
   label = "Download",
+  why = "",
 }: {
   actions: Record<string, ExportAction>;
   disabled?: boolean;
   label?: string;
+  /** Why the download is held (site walk a faded key that did nothing on a press). With a reason the key looks
+   *  held but still answers a press: it says why and brings the tool's own notice, `#export-why`, into view. */
+  why?: string;
 }) {
   const tr = useT();
   const [busy, setBusy] = useState("");
@@ -265,6 +269,12 @@ export function ExportBar({
     }
   }
   const single = list.length === 1 ? list[0] : null;
+  const explain = () => {
+    setMessage(why);
+    const note = document.getElementById("export-why");
+    note?.scrollIntoView({ block: "center", behavior: "smooth" });
+    note?.focus({ preventScroll: true });
+  };
   return (
     <ToolSlot name="primary">
     <div className="exportbar" ref={box}>
@@ -272,11 +282,13 @@ export function ExportBar({
         ref={opener}
         type="button"
         className="export-main"
-        disabled={!!busy || (single ? single.off : list.every((a) => a.off))}
+        disabled={!why && (!!busy || (single ? single.off : list.every((a) => a.off)))}
+        aria-disabled={why ? true : undefined}
+        aria-describedby={why ? "export-why" : undefined}
         // A disclosure, not role="menu": a menu promises arrow keys, and these are
         // plain buttons reached with Tab (WCAG 4.1.2).
         aria-expanded={single ? undefined : open}
-        onClick={() => (single ? void run(single.name, single.run) : setOpen((o) => !o))}
+        onClick={() => (why ? explain() : single ? void run(single.name, single.run) : setOpen((o) => !o))}
       >
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14" /></svg>
         {tr(busy ? "Preparing…" : single ? single.name : label)}

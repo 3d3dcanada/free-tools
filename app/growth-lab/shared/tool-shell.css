@@ -384,7 +384,8 @@
   .exportbar .export-main:hover:not(:disabled) {
     filter: brightness(1.07);
   }
-  .exportbar .export-main:disabled {
+  .exportbar .export-main:disabled,
+  .exportbar .export-main[aria-disabled="true"] {
     opacity: 0.45;
   }
   .exportbar .export-main svg {
