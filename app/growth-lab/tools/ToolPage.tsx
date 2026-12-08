@@ -53,6 +53,12 @@ export default function ToolPage({
 }) {
   const [hydrated, setHydrated] = useState(false);
   const [view, setView] = useState<"edit" | "result">("result");
+  // A faded Download explains itself under the result (ExportBar), so it closes the settings sheet first.
+  useEffect(() => {
+    const show = () => setView("result");
+    window.addEventListener("tool-show-result", show);
+    return () => window.removeEventListener("tool-show-result", show);
+  }, []);
   const [drawer, setDrawer] = useState<"guide" | "feedback" | "finder" | null>(null);
   const [menu, setMenu] = useState(false);
   const [slots, setSlots] = useState<ToolSlots>({ history: null, primary: null, menu: null });

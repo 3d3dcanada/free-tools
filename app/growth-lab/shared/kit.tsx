@@ -271,9 +271,14 @@ export function ExportBar({
   const single = list.length === 1 ? list[0] : null;
   const explain = () => {
     setMessage(why);
-    const note = document.getElementById("export-why");
-    note?.scrollIntoView({ block: "center", behavior: "smooth" });
-    note?.focus({ preventScroll: true });
+    // On a phone the reason sits under the result, which the settings sheet hides: ask the page to show the result.
+    window.dispatchEvent(new Event("tool-show-result"));
+    // two frames: the page draws the result before the note is scrolled to
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      const note = document.getElementById("export-why");
+      note?.scrollIntoView({ block: "center", behavior: "smooth" });
+      note?.focus({ preventScroll: true });
+    }));
   };
   return (
     <ToolSlot name="primary">
