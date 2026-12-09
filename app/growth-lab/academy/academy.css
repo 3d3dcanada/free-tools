@@ -42,7 +42,8 @@
   }
   .academy-heading .lede {
     font-size: 1.15rem;
-    max-width: 65ch;
+    /* About 65 characters a line (2026-12-08): Geist's 0 is wide, so 65ch ran past 85 characters. */
+    max-width: 36rem;
     line-height: 1.65;
   }
   .course-hero h1 {
@@ -117,11 +118,14 @@
     white-space: nowrap;
     align-self: center;
   }
+  /* A lesson is long reading (2026-12-08): 17 px body, about 70 characters a line (72ch ran past 90 in Geist), soft
+     ink from --body. The step's own padding sits inside this width. */
   .reading {
-    max-width: 72ch;
+    max-width: 38rem;
   }
   .reading p,
   .reading li {
+    font-size: 1.0625rem;
     line-height: 1.8;
   }
   .reading h2 {
@@ -174,7 +178,7 @@
   }
   .practice {
     border-left: 3px solid #ff6a00;
-    background: color-mix(in srgb, #ff6a00 7%, #fff);
+    background: color-mix(in srgb, #ff6a00 12%, #121418);
     padding: 1rem 1.4rem;
     margin: 2rem 0;
   }
@@ -220,8 +224,8 @@
     font-size: 0.92rem;
   }
   .answer.retry {
-    border-color: #d34b00;
-    background: color-mix(in srgb, #ff6a00 7%, #fff);
+    border-color: #ff6a00;
+    background: color-mix(in srgb, #ff6a00 12%, #121418);
   }
   .quiz-status {
     min-height: 2rem;
@@ -271,7 +275,7 @@
     height: auto;
     border: 1px solid var(--line);
     border-radius: 6px;
-    background: #fff;
+    background: #15181b;
   }
   .aux-pic {
     margin-top: 0;
@@ -299,7 +303,7 @@
     height: auto;
     border: 1px solid var(--line);
     border-radius: 10px;
-    background: #fff;
+    background: #15181b;
     margin-bottom: 0.5rem;
   }
   .failure-pics a:hover span {
@@ -321,7 +325,15 @@
     max-width: 500px;
     margin-bottom: 2rem;
   }
+  /* The certificate is the thing being made: paper, with the paper tokens. */
   .certificate {
+    --ink: #0a0a0a;
+    --body: #404040;
+    --soft: #5c5c5c;
+    --line: #e5e5e5;
+    --line-strong: #d4d4d4;
+    --accent-ink: color-mix(in srgb, var(--accent) 50%, #0f0f0f);
+    color: var(--body);
     background: white;
     border: 1px solid var(--accent-line);
     border-top: 8px solid var(--accent);
@@ -557,7 +569,7 @@
   }
   .concept img {
     border-radius: 10px;
-    background: #fff;
+    background: #15181b;
     box-shadow: 0 0 50px -28px var(--accent);
   }
   .concept figcaption {
@@ -609,10 +621,10 @@
 /* Share (2026-10-09). The same menu as the tool pages. */
 .growth-lab .lesson-share { display: flex; justify-content: center; margin: 0.5rem 0 1rem; }
 .growth-lab .share-box { position: relative; }
-.growth-lab .share-box > button { min-height: 40px; padding: 0.45rem 1rem; border: 1px solid var(--line, #d4d4d4); border-radius: 6px; background: #fff; font: 600 12px/1 var(--mono, monospace); letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; }
-.growth-lab .share-menu { position: absolute; left: 50%; transform: translateX(-50%); top: calc(100% + 6px); z-index: 60; display: grid; min-width: 11rem; padding: 0.35rem; border: 1px solid var(--line, #d4d4d4); border-radius: 10px; background: #fff; box-shadow: 0 18px 40px -24px rgba(0,0,0,0.45); }
-.growth-lab .share-menu a, .growth-lab .share-menu button { display: block; min-height: 40px; padding: 0.55rem 0.75rem; border: 0; border-radius: 6px; background: none; color: #141717; font: 600 14px/1.2 inherit; text-align: left; text-decoration: none; cursor: pointer; }
-.growth-lab .share-menu a:hover, .growth-lab .share-menu button:hover { background: #eefcf9; }
+.growth-lab .share-box > button { min-height: 40px; padding: 0.45rem 1rem; border: 1px solid var(--line, #d4d4d4); border-radius: 6px; background: rgba(255, 255, 255, 0.07); color: var(--ink); font: 600 12px/1 var(--mono, monospace); letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; }
+.growth-lab .share-menu { position: absolute; left: 50%; transform: translateX(-50%); top: calc(100% + 6px); z-index: 60; display: grid; min-width: 11rem; padding: 0.35rem; border: 1px solid var(--line, #d4d4d4); border-radius: 10px; background: #15181b; box-shadow: 0 18px 40px -24px rgba(0,0,0,0.45); }
+.growth-lab .share-menu a, .growth-lab .share-menu button { display: block; min-height: 40px; padding: 0.55rem 0.75rem; border: 0; border-radius: 6px; background: none; color: var(--ink); font: 600 14px/1.2 inherit; text-align: left; text-decoration: none; cursor: pointer; }
+.growth-lab .share-menu a:hover, .growth-lab .share-menu button:hover { background: var(--accent-wash); }
 
 /*
  * The lesson as composed steps, and the hub as a course map (2026-11-11). The owner: "Even though these
@@ -645,7 +657,7 @@
     height: 44px;
     border: 1px solid var(--line-strong);
     border-radius: 50%;
-    background: #fff;
+    background: rgba(255, 255, 255, 0.06);
     color: var(--soft);
     font: 700 12px/1 var(--mono);
     text-decoration: none;
@@ -879,7 +891,7 @@
     position: relative;
     border-left: 3px solid #ff6a00;
     border-radius: 0 10px 10px 0;
-    background: color-mix(in srgb, #ff6a00 7%, #fff);
+    background: color-mix(in srgb, #ff6a00 12%, #121418);
     line-height: 1.55;
   }
   .mistake-cards li::before {
@@ -887,7 +899,7 @@
     position: absolute;
     left: 1rem;
     top: 0.85rem;
-    color: #c24e00;
+    color: #ff8a3d;
     font-weight: 900;
   }
   .practice-task {
@@ -935,7 +947,7 @@
     padding: 0.7rem 0.85rem;
     border: 1px solid var(--line);
     border-radius: 10px;
-    background: #fff;
+    background: rgba(255, 255, 255, 0.05);
   }
   .q-card .choice:has(input:checked) {
     border-color: var(--accent);
@@ -974,7 +986,7 @@
     height: auto;
     border: 1px solid var(--line);
     border-radius: 8px;
-    background: #fff;
+    background: #15181b;
   }
   .next-link small {
     display: block;
@@ -1085,7 +1097,7 @@
     height: auto;
     border: 1px solid var(--line);
     border-radius: 8px;
-    background: #fff;
+    background: #15181b;
   }
   .lesson-map-text small {
     display: block;
@@ -1190,24 +1202,27 @@
   object-fit: cover;
 }
 
-/* Lesson grounds (2026-11-15). A lesson was one plain white page from top to bottom. The page now sits on the paper
-   hexagon wall, the heading block on a neon tint, and the lesson's steps take paper and tint by turn. The hexagon
-   is drawn here as a background image so this stylesheet stays self-contained. Text, quizzes and progress unchanged. */
+/* Lesson grounds. 2026-11-15 they were paper and neon tint with a hexagon pattern; 2026-12-08 one dark ground (the owner:
+   a bright band after a dark one hurts the eyes of anyone at a screen all day). The heading block and the steps are
+   told apart by a step in tone. The lesson diagrams are drawn black on white: on this ground they are shown inverted
+   (white lines on dark), with the hue turned back so the orange and teal marks keep their colour. */
 .growth-lab .lesson-page {
-  --hex: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100'%3E%3Cpath d='M28 66L0 50L0 16L28 0L56 16L56 50L28 66L28 100' fill='none' stroke='%230a0a0a' stroke-opacity='.07'/%3E%3C/svg%3E");
-  background: #f4f1ec var(--hex) 0 0 / 56px 100px;
+  background: #0a0b0d;
 }
 .growth-lab .lesson-page .lesson-head {
-  background: color-mix(in srgb, var(--accent, #04d9c4) 13%, #f7f4ef) var(--hex) 0 0 / 56px 100px;
+  background: #121418;
   border-radius: 20px;
   padding: clamp(1.1rem, 4vw, 2.5rem);
 }
 .growth-lab .lesson-page .lesson-step {
-  background: #faf8f5 var(--hex) 0 0 / 56px 100px;
+  background: #0e1013;
   border-radius: 18px;
   padding: clamp(1rem, 3.5vw, 2rem);
   margin-block: 1.25rem;
 }
 .growth-lab .lesson-page .lesson-step:nth-of-type(even) {
-  background-color: color-mix(in srgb, var(--accent, #04d9c4) 11%, #f7f4ef);
+  background-color: #121418;
+}
+.growth-lab img[src*="/academy/diagrams/"] {
+  filter: invert(0.92) hue-rotate(180deg);
 }

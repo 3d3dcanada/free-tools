@@ -1,9 +1,9 @@
 {
   "source": "3d3d-site app/growth-lab",
-  "sourceCommit": "fb53b0e2",
+  "sourceCommit": "515032af",
   "sourceHadUncommittedChanges": false,
   "files": 722,
-  "treeSha256": "8b92ce2434ac6c78428faf541a25d04ad49e68987a2147578f2cd08427e95ccd",
+  "treeSha256": "e5e22cda211efacbde8ed4fcd5c06ef9cf3052a6c81b31fb05f16fb181e71c6c",
   "syncedTests": [
     "tests/design-studio.test.mts",
     "tests/draft-language.test.mts",

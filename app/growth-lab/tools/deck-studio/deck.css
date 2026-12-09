@@ -1,13 +1,13 @@
-/* Deck Studio: a full-screen editor in the 3d3d.ca system. Paper chrome,
+/* Deck Studio: a full-screen editor in the 3d3d.ca system. Dark chrome (one ground, 2026-12-08),
    Geist + Geist Mono, teal-led neon accents, glass panels, a dark stage so
    the slide is the brightest thing on screen. */
 
 .ds-root {
   --ds-accent: #04d9c4;
-  --ds-ink: #0a0a0a;
-  --ds-soft: #5c5c5c;
-  --ds-line: #e5e1da;
-  --ds-panel: rgba(255, 255, 255, 0.86);
+  --ds-ink: #f3f4f5;
+  --ds-soft: #a9afb4;
+  --ds-line: rgba(255, 255, 255, 0.14);
+  --ds-panel: rgba(18, 20, 24, 0.9);
   --ds-mono: "Geist Mono Variable", ui-monospace, monospace;
   position: relative;
   display: grid;
@@ -15,7 +15,7 @@
   height: 100%;
   min-height: 0;
   overflow: hidden;
-  background: #f3f1ec;
+  background: #0a0b0d;
   color: var(--ds-ink);
   font-family: "Geist Variable", system-ui, sans-serif;
   user-select: none;
@@ -61,7 +61,7 @@
 .ds-root .ds-primary {
   border-color: var(--ds-accent);
   background: var(--ds-accent);
-  color: var(--ds-ink);
+  color: #0a0a0a;
   box-shadow: 0 0 22px -8px var(--ds-accent);
 }
 
@@ -113,7 +113,7 @@
     0 0 24px -6px var(--ds-accent);
 }
 .ds-rail-slide:hover .ds-thumb {
-  box-shadow: 0 0 0 2px #b8b2a7;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.4);
 }
 .ds-rail-n {
   flex: none;
@@ -124,7 +124,7 @@
   font-size: 9.5px;
 }
 .ds-rail li.on .ds-rail-n {
-  color: #00a493;
+  color: #04d9c4;
   font-weight: 700;
 }
 .ds-rail-hidden {
@@ -156,7 +156,7 @@
   min-height: 24px !important;
   padding: 0 !important;
   border-radius: 5px !important;
-  background: rgba(255, 255, 255, 0.94) !important;
+  background: rgba(18, 20, 24, 0.94) !important;
   font-family: inherit !important;
   font-size: 12px !important;
   letter-spacing: 0 !important;
@@ -404,7 +404,7 @@
   gap: 0.3rem;
 }
 .ds-field > span {
-  color: #3d3d3d;
+  color: #d0d4d8;
 }
 .ds-num {
   display: flex;
@@ -463,7 +463,7 @@
   width: 22px;
   height: 12px;
   border-radius: 999px;
-  background: #d4d4d4;
+  background: rgba(255, 255, 255, 0.25);
   position: relative;
   transition: background 140ms ease;
 }
@@ -591,7 +591,7 @@
 }
 .ds-danger:hover {
   border-color: #ff2d92 !important;
-  color: #b0105a !important;
+  color: #ff7ab5 !important;
 }
 .ds-wide-btn {
   width: 100%;
@@ -602,7 +602,7 @@
   padding: 0.2rem 0 !important;
   border: 0 !important;
   background: none !important;
-  color: #00796e !important;
+  color: #04d9c4 !important;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -663,7 +663,7 @@
   border: 1px solid var(--ds-line);
   border-bottom-width: 2px;
   border-radius: 4px;
-  background: #fff;
+  background: rgba(255, 255, 255, 0.1);
   font-family: var(--ds-mono);
   font-size: 10px;
   text-align: center;
@@ -728,13 +728,13 @@
   max-height: min(86svh, 900px);
   border: 1px solid rgba(4, 217, 196, 0.35);
   border-radius: 16px;
-  background: #faf8f5;
+  background: #121418;
   box-shadow:
     0 40px 100px -40px rgba(0, 0, 0, 0.6),
     0 0 80px -40px var(--ds-accent, #04d9c4);
   animation: ds-rise 220ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
   font-family: "Geist Variable", system-ui, sans-serif;
-  color: #0a0a0a;
+  color: #f3f4f5;
 }
 .ds-modal-wide {
   width: min(1180px, 100%);
@@ -744,7 +744,7 @@
   align-items: center;
   justify-content: space-between;
   padding: 0.9rem 1.2rem;
-  border-bottom: 1px solid #e5e1da;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 .ds-modal > header h2 {
   margin: 0;
@@ -768,7 +768,7 @@
 }
 .ds-modal-lead {
   margin: 0 0 1rem;
-  color: #5c5c5c;
+  color: #b4babf;
 }
 .ds-template-grid {
   display: grid;
@@ -782,7 +782,7 @@
 }
 .ds-template p {
   margin: 0;
-  color: #5c5c5c;
+  color: #b4babf;
   font-size: 13px;
 }
 .ds-template-meta {
@@ -812,7 +812,7 @@
   display: flex;
   gap: 4px;
   padding: 4px;
-  background: #ece9e3;
+  background: #1a1d21;
 }
 .ds-template-strip .ds-thumb {
   border-radius: 3px;
@@ -826,7 +826,7 @@
   padding: 0.6rem;
   border: 1px solid #ff6a0066;
   border-radius: 8px;
-  background: #fff6ef;
+  background: color-mix(in srgb, #ff6a00 12%, #121418);
   font-size: 12px;
 }
 .ds-confirm span {
@@ -844,11 +844,11 @@
   gap: 0.45rem !important;
   padding: 0.4rem !important;
   border-radius: 10px !important;
-  background: #fff !important;
+  background: rgba(255, 255, 255, 0.06) !important;
 }
 .ds-layout .ds-thumb {
   border-radius: 6px;
-  box-shadow: 0 0 0 1px #e5e1da;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.14);
 }
 .ds-layout:hover {
   border-color: #04d9c4 !important;
@@ -906,7 +906,7 @@
 .ds-icon-grid span {
   overflow: hidden;
   max-width: 100%;
-  color: #5c5c5c;
+  color: #b4babf;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -923,16 +923,16 @@
   align-items: center;
   gap: 1rem;
   padding: 0.8rem 0.9rem;
-  border: 1px solid #e5e1da;
+  border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 10px;
-  background: #fff;
+  background: rgba(255, 255, 255, 0.05);
 }
 .ds-export strong {
   font-size: 15px;
 }
 .ds-export p {
   margin: 0.2rem 0 0;
-  color: #5c5c5c;
+  color: #b4babf;
   font-size: 12.5px;
 }
 
@@ -1217,7 +1217,7 @@
   min-height: 56px !important;
   border-color: var(--ds-line) !important;
   border-radius: 10px !important;
-  background: #fff !important;
+  background: rgba(255, 255, 255, 0.06) !important;
 }
 /* The tool pages wrap every nav in their content; the rail is one column. */
 .ds-root .ds-main > .ds-rail {
@@ -1266,7 +1266,7 @@
     border: 0;
     border-top: 1px solid var(--accent-line, var(--ds-accent));
     border-radius: 18px 18px 0 0;
-    background: #faf8f5;
+    background: #0f1114;
     box-shadow: 0 -18px 40px -26px rgba(0, 0, 0, 0.45);
   }
   /* The save note would sit on the page while the sheet shrinks the stage. */
@@ -1345,11 +1345,11 @@
 .ds-layer-list { list-style: none; margin: 0.5rem 0; padding: 0; max-height: 240px; overflow: auto; }
 .ds-layer-list li { display: flex; gap: 0.3rem; margin-bottom: 0.3rem; }
 .ds-layer-list button:first-child { flex: 1; min-width: 0; text-align: left; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.ds-layer-list button[aria-pressed=true] { background: #d6eee6; border-color: var(--ds-accent); }
+.ds-layer-list button[aria-pressed=true] { background: color-mix(in srgb, #04d9c4 20%, #121418); border-color: var(--ds-accent); }
 .ds-layer-list button, .ds-layer-actions button { min-height: 36px; }
 .ds-layer-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 0.3rem; }
 .ds-layer-actions button { white-space: normal; }
-.ds-export-review { padding: 0.8rem; background: #edf0e8; border: 1px solid var(--ds-line); border-radius: 8px; margin-bottom: 0.7rem; }
+.ds-export-review { padding: 0.8rem; background: rgba(255, 255, 255, 0.05); border: 1px solid var(--ds-line); border-radius: 8px; margin-bottom: 0.7rem; }
 .ds-export-review strong { display: block; overflow-wrap: anywhere; }
 .ds-export-review p { font-size: 12px; line-height: 1.5; margin: 0.4rem 0; }
 @media (max-width: 700px) {
