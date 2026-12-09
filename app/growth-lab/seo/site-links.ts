@@ -14,7 +14,9 @@ const frenchServices: Record<string, string> = {
 };
 export function sitePath(path: string, locale: Locale) {
   // Existing English-only services and reference hubs retain their real URL.
-  return SITE_BASE + (locale === "fr" ? (frenchServices[path] ?? path) : path);
+  // A link with a query (the quote forms) keeps it: /quote?for=software opens /fr/devis?for=software in French.
+  const [base, query] = path.split(/(?=\?)/);
+  return SITE_BASE + (locale === "fr" ? (frenchServices[base] ?? base) : base) + (query ?? "");
 }
 
 /** The absolute 3D3D address for an href `sitePath` returned (it already is one in the standalone build). */
