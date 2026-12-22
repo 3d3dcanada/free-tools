@@ -939,6 +939,10 @@ export const frenchUi: Record<string, string> = {
   "What was missing?": "Qu’est-ce qui manquait?",
   "Thanks. That goes straight to the person who builds these.":
     "Merci. Cela parvient directement à la personne qui construit ces outils.",
+  "Want a card people tap with their phone? We make those.":
+    "Vous voulez une carte qu’on touche avec son téléphone? Nous en fabriquons.",
+  "Tired of typing these by hand? We build software that does it.":
+    "Fatigué de tout taper à la main? Nous créons des logiciels qui le font.",
   "Need NFC keychains or cards with this on them? We make those.":
     "Besoin de porte-clés ou de cartes NFC avec ceci? Nous les fabriquons.",
   "Want it printed or made in 3D?": "Voulez-vous l’imprimer ou le fabriquer en 3D?",

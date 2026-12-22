@@ -2,9 +2,9 @@ import type { ToolGuide } from "../guide";
 export default {
   slug: "business-card",
   locale: "en",
-  title: "Free Business Card Maker, Front & Back PDF | 3D3D",
+  title: "Free Business Card Maker: Print-Ready PDF, No Sign-Up",
   description:
-    "Design both sides of a business card with 17 templates, your details and a vCard QR. Print PDF with bleed, or a 10-up sheet. No signup or uploads.",
+    "Pick one of 17 designs, type your details, download a two-sided PDF ready for the printer, or a sheet of 10 to print at home. Free, no account, no watermark.",
   name: "Free Business Card Maker",
   headline: "Make a good introduction.",
   summary: "Design two faces, add a contact QR and prepare a measured print PDF.",

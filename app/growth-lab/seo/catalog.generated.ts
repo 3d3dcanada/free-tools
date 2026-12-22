@@ -5,9 +5,9 @@ export const catalogs = {
       slug: "business-card",
       name: "Free Business Card Maker",
       short: "Free Business Card Maker",
-      title: "Free Business Card Maker, Front & Back PDF | 3D3D",
+      title: "Free Business Card Maker: Print-Ready PDF, No Sign-Up",
       description:
-        "Design both sides of a business card with 17 templates, your details and a vCard QR. Print PDF with bleed, or a 10-up sheet. No signup or uploads.",
+        "Pick one of 17 designs, type your details, download a two-sided PDF ready for the printer, or a sheet of 10 to print at home. Free, no account, no watermark.",
       summary: "Design two faces, add a contact QR and prepare a measured print PDF.",
     },
     {
@@ -331,9 +331,9 @@ export const catalogs = {
       slug: "business-card",
       name: "Créateur de cartes de visite gratuit",
       short: "Créateur de cartes de visite gratuit",
-      title: "Carte de visite gratuite, PDF recto verso | 3D3D",
+      title: "Carte de visite gratuite à imprimer, sans inscription",
       description:
-        "Créez une carte recto verso avec 17 modèles, vos coordonnées et un QR vCard. PDF avec fond perdu ou planche de 10, sans inscription ni téléversement.",
+        "Choisissez parmi 17 modèles, entrez vos coordonnées et téléchargez un PDF recto verso prêt pour l’imprimeur ou une planche de 10. Gratuit, sans filigrane.",
       summary: "Composez les deux faces, ajoutez un QR et préparez le PDF d’impression.",
     },
     {

@@ -2,9 +2,9 @@ import type { ToolGuide } from "../guide";
 export default {
   slug: "business-card",
   locale: "fr",
-  title: "Carte de visite gratuite, PDF recto verso | 3D3D",
+  title: "Carte de visite gratuite à imprimer, sans inscription",
   description:
-    "Créez une carte recto verso avec 17 modèles, vos coordonnées et un QR vCard. PDF avec fond perdu ou planche de 10, sans inscription ni téléversement.",
+    "Choisissez parmi 17 modèles, entrez vos coordonnées et téléchargez un PDF recto verso prêt pour l’imprimeur ou une planche de 10. Gratuit, sans filigrane.",
   name: "Créateur de cartes de visite gratuit",
   headline: "Une présentation soignée.",
   summary: "Composez les deux faces, ajoutez un QR et préparez le PDF d’impression.",

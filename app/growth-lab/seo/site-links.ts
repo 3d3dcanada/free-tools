@@ -10,7 +10,6 @@ const frenchServices: Record<string, string> = {
   "/nfc-tags": "/fr/etiquettes-nfc",
   "/private-ai": "/fr/ia-privee",
   "/private-ai/setup": "/fr/ia-privee/installation",
-  "/punch-clock": "/fr/pointeuse",
 };
 export function sitePath(path: string, locale: Locale) {
   // Existing English-only services and reference hubs retain their real URL.
