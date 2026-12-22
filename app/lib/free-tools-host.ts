@@ -17,6 +17,11 @@ export const TURNSTILE_SITE_KEY: string | null = (import.meta.env.VITE_TURNSTILE
 /** Prefix for links from a tool to a page of the 3D3D site. */
 export const SITE_BASE = "https://3d3d.ca";
 
+/** The 3D3D site shows its row of 3D makers here; this copy has none. */
+export function MakerShelf(_props: { lang?: "en" | "fr"; without?: string }): null {
+  return null;
+}
+
 /** The 3D3D site shows its page visit count at the foot of a tool's How This Works sheet; this copy has no analytics. */
 export function VisitCount(_props: { fr: boolean; className?: string }): null {
   return null;

@@ -9,7 +9,7 @@ import { hubSchema } from "../seo/hub-schema";
 import { AppIcon, AppTile, CATEGORY_ACCENT, SearchGlyph } from "../shared/toolIcons";
 import { TOOL_FAMILIES } from "../seo/tool-families";
 import { readRecent } from "./recent";
-import { SITE_BASE } from "../../lib/free-tools-host";
+import { MakerShelf, SITE_BASE } from "../../lib/free-tools-host";
 /** Real screens of the tools, for the moving row at the top of the hub. */
 const SHOTS: [string, string, string][] = [
   ["qr-code", "QR Studio", "#04D9C4"],
@@ -200,6 +200,7 @@ function Hub({ guide }: { guide: Guide }) {
           <button type="button" onClick={() => setQuery("")}>{tr("Clear Search")}</button>
         </p>
       )}
+      {!query && <MakerShelf lang={locale === "fr" ? "fr" : "en"} without="tools" />}
       {!query &&
         MORE.map((group) => (
           <section key={group.title} className="hub-group hub-more" aria-label={tr(group.title)} style={{ ["--accent" as string]: group.accent }}>
