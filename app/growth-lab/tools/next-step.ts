@@ -10,7 +10,7 @@ import { categoryFor } from "./navigation";
 type Step = { text: string; path: string };
 /** Tools whose own next step beats their category's. */
 const BY_TOOL: Record<string, Step> = {
-  "business-card": { text: "Want a card people tap with their phone? We make those.", path: "/nfc-tags" },
+  "business-card": { text: "Want a card people tap with their phone? We make those.", path: "/tap-card-maker" },
 };
 const STEPS: Record<string, Step> = {
   "QR and Contacts": { text: "Need NFC keychains or cards with this on them? We make those.", path: "/nfc-tags" },

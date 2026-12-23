@@ -9,7 +9,7 @@ export default {
   headline: "Une page. Une invitation claire.",
   summary: "Composez un feuillet sur une toile avec vos textes, vos photos et un code QR.",
   answer:
-    "Créez gratuitement un dépliant sur une toile de conception complète : choisissez l’un des 13 modèles, modifiez les textes directement sur la page, déposez votre propre photo, puis téléchargez un PDF d’impression avec 3 mm de fond perdu et des traits de coupe, un PNG ou un SVG. Aucun fichier n’est transmis. Choisissez d’abord le format lettre, A4, A5 ou demi-lettre et gardez les textes à l’intérieur de la zone sûre en pointillé.",
+    "Créez gratuitement un dépliant sur une toile de conception complète : choisissez l’un des 13 modèles, modifiez les textes directement sur la page, déposez votre propre photo, puis téléchargez un PDF d’impression avec 3 mm de fond perdu et des traits de coupe, un PNG ou un SVG. Rien n’est transmis sans que vous le demandiez. Choisissez d’abord le format lettre, A4, A5 ou demi-lettre et gardez les textes à l’intérieur de la zone sûre en pointillé.",
   steps: [
     "Choisissez le papier et l’un des 13 modèles qui laisse assez de place au message principal. Pour un événement, indiquez le nom, la date, le lieu et l’action attendue. Pour une offre commerciale, précisez le service et la façon de répondre.",
     "Cliquez sur un texte de la page pour le modifier, ou remplissez le panneau des textes. Déposez votre photo sur un cadre et vérifiez son cadrage et ses détails à la taille d’impression. Utilisez les thèmes et les couleurs pour que le texte se distingue nettement de son fond.",

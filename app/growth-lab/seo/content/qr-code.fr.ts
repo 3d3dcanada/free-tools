@@ -4,12 +4,12 @@ export default {
   locale: "fr",
   title: "Générateur QR gratuit, sans expiration | 3D3D",
   description:
-    "Créez et vérifiez des codes QR statiques avec couleurs, logo et contacts. Export SVG, PNG, PDF ou EPS local, sans compte ni expiration.",
+    "Créez et vérifiez des codes QR statiques avec couleurs, logo et contacts. Export SVG, PNG, PDF ou EPS local, sans expiration.",
   name: "Générateur de code QR gratuit",
   headline: "Un code qui vous appartient.",
   summary: "Créez des codes statiques pour des liens, contacts, réseaux et événements.",
   answer:
-    "Créez gratuitement un code QR statique avec vos couleurs, votre logo et une légende, puis téléchargez-le en SVG, PNG, PDF ou EPS. Aucun fichier n’est transmis. Le code contient directement les renseignements choisis, sans redirection par abonnement, suivi des lectures ni expiration. Vérifiez sa lecture avant de le partager.",
+    "Créez gratuitement un code QR statique avec vos couleurs, votre logo et une légende, puis téléchargez-le en SVG, PNG, PDF ou EPS. Rien n’est transmis sans que vous le demandiez. Le code contient directement les renseignements choisis, sans redirection par abonnement, suivi des lectures ni expiration. Vérifiez sa lecture avant de le partager.",
   steps: [
     "Choisissez d’abord le contenu. Un site demande une adresse complète; un contact, un réseau ou un événement utilise des champs précis. Vérifiez les renseignements et ne saisissez que ce que le destinataire doit pouvoir lire.",
     "Réglez les couleurs, les points et les coins. Ajoutez un petit logo au besoin, en conservant une marge dégagée autour du symbole. L’éditeur augmente la correction d’erreurs avec un logo, sans garantir la lecture sur tous les téléphones.",

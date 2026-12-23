@@ -8,6 +8,7 @@ const frenchServices: Record<string, string> = {
   "/software-development": "/fr/logiciels",
   "/website-design": "/fr/sites-web",
   "/nfc-tags": "/fr/etiquettes-nfc",
+  "/tap-card-maker": "/fr/createur-carte-nfc",
   "/private-ai": "/fr/ia-privee",
   "/private-ai/setup": "/fr/ia-privee/installation",
 };

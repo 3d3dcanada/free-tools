@@ -4,7 +4,7 @@ export default {
   locale: "fr",
   title: "Numéroter et marquer un PDF gratuitement | 3D3D",
   description:
-    "Ajoutez des numéros de page, un texte ou une image à un PDF localement. Réglez position et opacité, vérifiez l’aperçu et téléchargez sans compte.",
+    "Ajoutez des numéros de page, un texte ou une image à un PDF localement. Réglez position et opacité, vérifiez l’aperçu et téléchargez.",
   name: "Numéros et marques sur PDF",
   headline: "Une indication claire sur la nouvelle copie.",
   summary: "Ajoutez une suite de numéros ou une marque visible aux pages PDF.",

@@ -1,5 +1,5 @@
 import { initialTag, payload, safeUrl } from "../qr-code/model";
-import { isDeck, themeById, uid, type Background, type Deck, type El, type Slide } from "../deck-studio/model";
+import { isDeck, themeById, uid, type Background, type Deck, type El, type Paint, type ShapeEl, type Slide } from "../deck-studio/model";
 import { localize, tl } from "./i18n";
 import { TEMPLATES, type Template } from "./templates";
 import { SELLER_CARDS, SELLER_FLYERS, SELLER_POSTERS, SELLER_SOCIAL } from "./templates/seller";
@@ -333,6 +333,15 @@ export function normalizeCard(next: Design, prev: Design): Design {
   return details === next.details ? freed : applyDetails({ ...freed, details });
 }
 
+/** The theme colour that reads on the panel under a photo frame. Every template draws one there. */
+export function readsOn(els: El[], frame: El): Paint {
+  const cx = frame.x + frame.w / 2, cy = frame.y + frame.h / 2;
+  const panel = els.slice(0, els.indexOf(frame)).filter((e): e is ShapeEl => e.type === "shape" && SOLID.has(e.shape) && e.opacity > 0.8 && e.x <= cx && e.x + e.w >= cx && e.y <= cy && e.y + e.h >= cy).at(-1);
+  const on = /^theme:(accent[23]?)$/.exec(panel?.fill ?? "")?.[1];
+  return on ? `theme:on-${on}` : "theme:accent";
+}
+const SOLID = new Set(["rect", "round", "pill", "ellipse", "arch", "blob"]);
+
 /* ---------------------------------------------------------------- Resize and switch, keeping your work */
 
 // What a format change carries from your edited element onto the redrawn one.
@@ -341,7 +350,7 @@ const STYLE_KEYS = [
   "lineHeight", "tracking", "list", "pad", "radius", "opacity", "rot", "shadow", "locked", "shape", "name", "paths", "fit",
   "filter", "border", "borderW", "mask", "kind", "labels", "series", "legend", "values", "grid", "rows", "header", "stripe", "accent", "bg",
 ] as const;
-const CONTENT_KEYS = { text: ["text", "bind"], image: ["src", "fx", "fy", "filter"], qr: ["value", "bind"], icon: ["name", "paths"], chart: ["labels", "series"], table: ["rows"], shape: [] } as const;
+const CONTENT_KEYS = { text: ["text", "bind"], image: ["src", "fx", "fy", "filter", "paths"], qr: ["value", "bind"], icon: ["name", "paths"], chart: ["labels", "series"], table: ["rows"], shape: [] } as const;
 
 /**
  * Redraw the design for a new size or a new template. Your words, photos and
@@ -386,6 +395,7 @@ export function reflow(old: Design, to: { template?: string; format?: string }, 
         for (const k of STYLE_KEYS) if (k in src && JSON.stringify(src[k]) !== JSON.stringify(base[k])) out[k] = src[k];
         if (e.type === "text" && o?.type === "text" && m.type === "text" && m.size !== o.size) (out as { size: number }).size = (e as { size: number }).size * (m.size / o.size);
       }
+      if (out.type === "image" && out.paths && !sameTemplate) out.color = readsOn(page.els, e);
       els.push(out as El);
     }
     // Things you added yourself keep their place, scaled to the new size.

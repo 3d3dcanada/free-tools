@@ -5,9 +5,9 @@ export default {
   name: "Free Wi-Fi QR Code Generator",
   headline: "Let guests connect with a scan.",
   description:
-    "Make a free Wi-Fi QR sign with your network name and password. Static, local and scan-checked. Download PNG, SVG or PDF without an account.",
+    "Make a free Wi-Fi QR sign with your network name and password. Static, local and scan-checked. Download PNG, SVG or PDF.",
   answer:
-    "Create a free Wi-Fi QR code that carries your network name, encryption choice and password directly. Nothing is uploaded. Guests scan the printed code with a compatible phone to join the network. Start with a guest network, check the decoded credentials, then test a real phone before displaying the sign.",
+    "Create a free Wi-Fi QR code that carries your network name, encryption choice and password directly. Nothing is uploaded unless you ask for it. Guests scan the printed code with a compatible phone to join the network. Start with a guest network, check the decoded credentials, then test a real phone before displaying the sign.",
   steps: [
     "Enter the exact guest-network name, including capitals and spaces. Choose WPA, WEP or an open network to match the router.",
     "Enter the password and mark the network hidden only if it is actually hidden. A QR code is readable data, so display it only where guests should receive access.",

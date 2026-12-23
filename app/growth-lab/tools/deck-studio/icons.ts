@@ -7,6 +7,10 @@ import {
   Search, Settings, ThumbsUp, Trophy, Gem, Crown, Infinity as InfinityIcon, ArrowRight, ArrowUpRight, Repeat,
   Hourglass, Timer, Map, Database, Server, Bot, Brain, Microscope, FlaskConical, Hammer, Ruler, Printer,
   Box, Boxes, Shirt, Utensils, Stethoscope, Scale, Banknote, Receipt, PiggyBank, BadgeCheck, Quote, Play,
+  PawPrint, Cake, PartyPopper, Guitar, Ticket, ShoppingBag, Tag, Sprout, Dog, Cat, TreePine, Trees, Dumbbell, Scissors,
+  Paintbrush, Flower2, Pizza, Beer, Wine, Baby, Fish, Sailboat, Tent, Key, Shovel, Bed, Bus, Tractor, Snowflake, Umbrella, Mic,
+  Clapperboard, Bone, Rabbit, IceCreamCone, Sandwich, Croissant, Apple, Carrot, Soup, Volleyball, Armchair, Lamp, Rainbow, Bell,
+  Bird, Church, Drum, Piano, Theater, HandHeart, Glasses,
 } from "lucide";
 
 type Node = [string, Record<string, string | number>][];
@@ -41,6 +45,14 @@ export const CURATED: Record<string, Node> = {
   printer: Printer, box: Box, boxes: Boxes, shirt: Shirt, utensils: Utensils, stethoscope: Stethoscope,
   scale: Scale, banknote: Banknote, receipt: Receipt, "piggy-bank": PiggyBank, "badge-check": BadgeCheck,
   quote: Quote, play: Play,
+  "paw-print": PawPrint, cake: Cake, "party-popper": PartyPopper, guitar: Guitar, ticket: Ticket, "shopping-bag": ShoppingBag,
+  tag: Tag, sprout: Sprout, dog: Dog, cat: Cat, "tree-pine": TreePine, trees: Trees, dumbbell: Dumbbell, scissors: Scissors,
+  paintbrush: Paintbrush, "flower-2": Flower2, pizza: Pizza, beer: Beer, wine: Wine, baby: Baby, fish: Fish, sailboat: Sailboat,
+  tent: Tent, key: Key, shovel: Shovel, bed: Bed, bus: Bus, tractor: Tractor, snowflake: Snowflake, umbrella: Umbrella, mic: Mic,
+  clapperboard: Clapperboard, bone: Bone, rabbit: Rabbit, "ice-cream-cone": IceCreamCone, sandwich: Sandwich,
+  croissant: Croissant, apple: Apple, carrot: Carrot, soup: Soup, volleyball: Volleyball, armchair: Armchair, lamp: Lamp,
+  rainbow: Rainbow, bell: Bell, bird: Bird, church: Church, drum: Drum, piano: Piano, theater: Theater, "hand-heart": HandHeart,
+  glasses: Glasses,
 } as unknown as Record<string, Node>;
 
 export const iconPaths = (name: string) => nodeToPaths(CURATED[name] ?? CURATED.sparkles);

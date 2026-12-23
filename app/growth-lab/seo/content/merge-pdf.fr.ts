@@ -4,7 +4,7 @@ export default {
   locale: "fr",
   title: "Fusionner des PDF gratuitement et localement | 3D3D",
   description:
-    "Réunissez vos PDF sur votre appareil. Vérifiez les pages, corrigez leur ordre et téléchargez un document sans compte, filigrane ni téléversement.",
+    "Réunissez vos PDF sur votre appareil. Vérifiez les pages, corrigez leur ordre et téléchargez un document sans filigrane ni téléversement.",
   name: "Fusionner des PDF",
   headline: "Un document, dans le bon ordre.",
   summary: "Réunissez plusieurs PDF et vérifiez la séquence des pages.",

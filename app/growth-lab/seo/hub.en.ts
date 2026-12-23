@@ -4,12 +4,12 @@ export default {
   locale: "en",
   title: "Free Browser Tools for Design, Files & 3D Printing | 3D3D",
   description:
-    "Choose a free local tool for QR codes, graphics, images, PDFs, business documents and 3D printing. No account, no watermark, no trial and nothing uploaded.",
+    "Choose a free local tool for QR codes, graphics, images, PDFs, business documents and 3D printing. No watermark, no trial and nothing uploaded.",
   name: "Free Browser Tools",
   headline: "Make something useful.",
   summary: "A local workshop for design, documents and print preparation.",
   answer:
-    "Use free browser tools to make QR codes, presentations, posters, cards and business documents, process images and PDFs, or plan a 3D print. Search by the job you need, open the matching editor and download your result. No account is required, your files are not uploaded, and there is no trial, watermark or expiry.",
+    "Use free browser tools to make QR codes, presentations, posters, cards and business documents, process images and PDFs, or plan a 3D print. Search by the job you need, open the matching editor and download your result. Your files are not uploaded, and there is no trial, watermark or expiry.",
   steps: [
     "Search for the job, such as Wi-Fi, resize, invoice or STL, or choose a category. The short description beside each tool explains its output. Select a specific intent page when you want an editor already configured for that task.",
     "Review the initial example and the input limits. Add your own text or files, adjust the relevant controls and inspect the preview. Keep original files available so you can compare them with the new output.",
@@ -44,8 +44,8 @@ export default {
   ],
   faqs: [
     {
-      q: "Do I need an account?",
-      a: "No. The tools are usable without signup, a trial or a paid unlock. Downloaded outputs do not receive a 3D3D watermark.",
+      q: "Do the tools add a watermark?",
+      a: "No. What you download is clean, and there is no trial and no paid unlock.",
     },
     {
       q: "Are source files sent to a server?",

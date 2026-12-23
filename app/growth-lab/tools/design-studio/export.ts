@@ -3,7 +3,7 @@ import geistExt from "@fontsource-variable/geist/files/geist-latin-ext-wght-norm
 import monoLatin from "@fontsource-variable/geist-mono/files/geist-mono-latin-wght-normal.woff2?url";
 import monoExt from "@fontsource-variable/geist-mono/files/geist-mono-latin-ext-wght-normal.woff2?url";
 import { download } from "../../shared/browser";
-import { FILTER_MATRIX, bgSvg, drawTableTextCanvas, elSvg, esc, loadImage, svgUrl } from "../deck-studio/export";
+import { FILTER_MATRIX, bgSvg, drawTableTextCanvas, elSvg, esc, loadImage, svgUrl, symbolSvg } from "../deck-studio/export";
 import { fontStack, paint, palette, type El, type ImageEl, type Slide, type TableEl, type TextEl } from "../deck-studio/model";
 import { chartSvg, shapePath } from "../deck-studio/render";
 import { BLEED, STUDIOS, fileName, type Design } from "./model";
@@ -163,8 +163,9 @@ async function photoSizes(slides: Slide[]): Promise<Sizes> {
 
 /** A photo cropped exactly as its frame shows it (fit, focus point, mask, look, border). */
 function photoArt(doc: Design, el: ImageEl, size: { w: number; h: number } | undefined, ext: Edges): string {
-  if (!el.src || !size) return "";
   const { w, h } = el;
+  if (!el.src && el.paths) return `<g transform="translate(${el.x} ${el.y})${el.rot ? ` rotate(${el.rot} ${w / 2} ${h / 2})` : ""}" opacity="${el.opacity}">${symbolSvg(el, doc)}</g>`;
+  if (!el.src || !size) return "";
   const id = `p-${el.id}`;
   const X = -ext.l,
     Y = -ext.t,
@@ -257,7 +258,7 @@ async function fontsReady() {
 }
 
 /** The page at `k` pixels per design unit, with `bleed` design units of artwork around it. */
-async function pagePixels(doc: Design, slide: Slide, k: number, bleed = 0): Promise<HTMLCanvasElement> {
+export async function pagePixels(doc: Design, slide: Slide, k: number, bleed = 0): Promise<HTMLCanvasElement> {
   await fontsReady();
   const { w, h } = doc.size!;
   const W = w + 2 * bleed,

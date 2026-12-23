@@ -4,12 +4,12 @@ export default {
   locale: "fr",
   title: "Code QR Wi-Fi gratuit pour vos invités | 3D3D",
   description:
-    "Créez un QR Wi-Fi avec le nom du réseau et son mot de passe. Vérification et export PNG, SVG ou PDF locaux, sans compte ni expiration.",
+    "Créez un QR Wi-Fi avec le nom du réseau et son mot de passe. Vérification et export PNG, SVG ou PDF locaux, sans expiration.",
   name: "Générateur de QR Wi-Fi gratuit",
   headline: "Connecter les invités en un scan.",
   summary: "Préparez une affiche lisible avec les paramètres exacts du réseau invité.",
   answer:
-    "Créez gratuitement un code QR Wi-Fi contenant le nom du réseau, son mode de protection et son mot de passe. Aucun renseignement n’est transmis. Un téléphone compatible peut lire l’affiche pour rejoindre le réseau. Choisissez le réseau invité, vérifiez les données décodées, puis testez une connexion réelle avant d’afficher le code.",
+    "Créez gratuitement un code QR Wi-Fi contenant le nom du réseau, son mode de protection et son mot de passe. Rien n’est transmis sans que vous le demandiez. Un téléphone compatible peut lire l’affiche pour rejoindre le réseau. Choisissez le réseau invité, vérifiez les données décodées, puis testez une connexion réelle avant d’afficher le code.",
   steps: [
     "Saisissez exactement le nom du réseau invité, espaces et majuscules compris. Choisissez WPA, WEP ou un réseau ouvert selon les paramètres réels du routeur, sans modifier ce choix pour masquer une erreur de connexion.",
     "Entrez le mot de passe et indiquez un réseau masqué uniquement s’il l’est réellement. Le contenu d’un QR reste lisible: affichez les identifiants seulement là où les visiteurs autorisés peuvent les recevoir.",

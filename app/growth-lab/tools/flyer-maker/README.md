@@ -6,7 +6,7 @@
 
 ## What it does
 
-Make a free flyer on a full design canvas: pick one of 13 templates, change the words on the page, drop in your own photo, then download a print PDF with 3 mm bleed and crop marks, a PNG or an SVG. Nothing is uploaded. Choose Letter, A4, A5 or half letter first, and keep words inside the dashed safe line shown on the page.
+Make a free flyer on a full design canvas: pick one of 13 templates, change the words on the page, drop in your own photo, then download a print PDF with 3 mm bleed and crop marks, a PNG or an SVG. Nothing is uploaded unless you ask for it. Choose Letter, A4, A5 or half letter first, and keep words inside the dashed safe line shown on the page.
 
 ## How to use it
 

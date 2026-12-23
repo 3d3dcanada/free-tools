@@ -4,7 +4,7 @@ export default {
   locale: "fr",
   title: "JPG en PDF gratuit au format Letter | 3D3D",
   description:
-    "Réunissez des photos JPEG en PDF localement. Format Letter présélectionné, marges réglables et ordre des pages modifiable, sans compte ni téléversement.",
+    "Réunissez des photos JPEG en PDF localement. Format Letter présélectionné, marges réglables et ordre des pages modifiable, sans téléversement.",
   name: "JPG en PDF",
   headline: "Rassemblez les pages photographiées.",
   summary: "Préparez un document Letter à partir de photos ou de scans JPEG.",

@@ -33,6 +33,6 @@ export function cleanSvgFragment(markup: unknown): string {
     ALLOWED_ATTR: ATTRS,
     RETURN_DOM_FRAGMENT: true,
   });
-  const svg = clean.firstElementChild;
+  const svg = clean?.firstElementChild;
   return svg?.tagName.toLowerCase() === "svg" ? svg.innerHTML : "";
 }

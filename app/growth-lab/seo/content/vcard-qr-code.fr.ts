@@ -9,7 +9,7 @@ export default {
   headline: "Un contact facile à conserver.",
   summary: "Placez les coordonnées directement dans un code pour les enregistrer sur téléphone.",
   answer:
-    "Créez gratuitement un code QR vCard pour permettre l’ajout de vos coordonnées au carnet d’adresses sans les retaper. Les champs de contact sont encodés directement et rien n’est transmis. Saisissez seulement les renseignements à partager, gardez la fiche concise et vérifiez le contact enregistré sur un téléphone avant l’impression.",
+    "Créez gratuitement un code QR vCard pour permettre l’ajout de vos coordonnées au carnet d’adresses sans les retaper. Les champs de contact sont encodés directement et rien n’est transmis sans que vous le demandiez. Saisissez seulement les renseignements à partager, gardez la fiche concise et vérifiez le contact enregistré sur un téléphone avant l’impression.",
   steps: [
     "Saisissez le prénom et le nom, puis les champs utiles: téléphone, courriel, entreprise et site. Évitez les renseignements privés sur une carte destinée à circuler publiquement. Un contact court est aussi plus facile à relire.",
     "Examinez la vCard produite et le résultat de lecture. Un contact long demande davantage de modules dans le QR et plus d’espace sur la carte imprimée. Conservez une marge claire autour du symbole.",

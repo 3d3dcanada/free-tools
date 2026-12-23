@@ -6,7 +6,7 @@
 
 ## What it does
 
-Create a free Wi-Fi QR code that carries your network name, encryption choice and password directly. Nothing is uploaded. Guests scan the printed code with a compatible phone to join the network. Start with a guest network, check the decoded credentials, then test a real phone before displaying the sign.
+Create a free Wi-Fi QR code that carries your network name, encryption choice and password directly. Nothing is uploaded unless you ask for it. Guests scan the printed code with a compatible phone to join the network. Start with a guest network, check the decoded credentials, then test a real phone before displaying the sign.
 
 ## How to use it
 

@@ -3,7 +3,7 @@ import { dt } from "../deck-studio/i18n";
 import type { El } from "../deck-studio/model";
 
 /** The studios' own French, registered by ./french from the French routes only (2026-11-11). */
-const FR = { ui: {} as Record<string, string>, content: {} as Record<string, string> };
+const FR: Record<"ui" | "content", Record<string, string>> = { ui: Object.create(null), content: Object.create(null) };
 export function addStudioFrench(ui: Record<string, string>, content: Record<string, string>) {
   Object.assign(FR.ui, ui);
   Object.assign(FR.content, content);

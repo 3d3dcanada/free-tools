@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import { SELLER_PHOTOS } from "../../../lib/free-tools-host";
+import { SELLER_PHOTOS, TapCard, mayTake } from "../../../lib/free-tools-host";
 import { useLocale } from "../../shared/locale";
 import { download } from "../../shared/browser";
 import { countExport } from "../../shared/tooluse";
@@ -17,6 +17,7 @@ import { EmptyFrame, SlideThumb, isPattern, shapeSvg } from "../deck-studio/rend
 import {
   BLEED,
   CARD_FIELDS,
+  SAMPLE_DETAILS,
   STUDIOS,
   buildDesign,
   cardQr,
@@ -95,6 +96,17 @@ const CARD_LABEL: Record<CardField, string> = {
   address: "Address",
   tagline: "Tagline",
 };
+
+/** The visitor's own card for the host's 3D maker: what they typed, their logo, and the colours of the side with the name. */
+function ownCard(d: Design) {
+  const own = Object.fromEntries(CARD_FIELDS.map((k) => {
+    const v = (d.details?.[k] ?? "").trim();
+    return [k, Object.values(SAMPLE_DETAILS).some((s) => s[k] === v) ? "" : v];
+  })) as Record<CardField, string>;
+  const named = (s: Design["slides"][number]) => s.els.find((e) => e.type === "text" && e.bind === "{name}");
+  const face = d.slides.find(named) ?? d.slides[0], name = named(face), logo = d.slides.flatMap((s) => s.els).find((e) => e.type === "image" && e.slot === "brand-logo" && e.src);
+  return { ...own, logo: logo?.type === "image" ? logo.src : "", paper: face.bg.kind === "solid" ? paint(d, face.bg.color, "") : "", ink: name?.type === "text" ? paint(d, name.color, "") : "" };
+}
 
 type Kind = "pdf" | "png" | "jpg" | "svg" | "sheet" | "json";
 
@@ -218,10 +230,11 @@ export default function PageStudio({ studio }: { studio: StudioId }) {
             adding things is in Content; on a phone Templates, Content, Style and Design are the one
             Edit Settings sheet, and the page keeps the screen above it. */}
         <History editor={{ undo: ed.undo, redo: ed.redo, canUndo: ed.canUndo, canRedo: ed.canRedo }} />
-        <ProjectLibrary value={deck} valid={(v): v is Design => isDesign(v, studio)} name={`${studio}-designs`} defaultName={deck.title} onLoad={d => { ed.commit(d); ed.setCur(0); ed.setSel([]); }} />
+        <ProjectLibrary value={deck} valid={(v): v is Design => isDesign(v, studio)} name={`${studio}-designs`} defaultName={deck.title} pic={async () => (await import("./export")).pagePixels(deck, deck.slides[0], 360 / Math.max(deck.size!.w, deck.size!.h))} onLoad={d => { ed.commit(d); ed.setCur(0); ed.setSel([]); }} />
         <ToolSlot name="primary">
           <button type="button" onClick={() => ed.setModal("export")}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14" /></svg>{tt("Download")}</button>
         </ToolSlot>
+        {cardStudio && !seller && <ToolSlot name="menu"><TapCard place="menu" lang={locale} card={ownCard(deck)} /></ToolSlot>}
 
         <div className="ds-main">
           {/* ------------------------------------------------ templates */}
@@ -470,6 +483,7 @@ export default function PageStudio({ studio }: { studio: StudioId }) {
             onClose={() => ed.setModal(null)}
             onImport={() => importPick.current?.click()}
             setStatus={ed.setStatus}
+            tapCard={cardStudio && !seller}
           />
         )}
       </div>
@@ -605,14 +619,17 @@ function ExportPanel({
   onClose,
   onImport,
   setStatus,
+  tapCard,
 }: {
   doc: Design;
   cur: number;
   onClose: () => void;
   onImport: () => void;
   setStatus: (s: string) => void;
+  tapCard: boolean;
 }) {
   const tt = useST();
+  const [done, setDone] = useState(false);
   const [busy, setBusy] = useState("");
   const [message, setMessage] = useState("");
   const [lowRes, setLowRes] = useState<string[]>([]);
@@ -651,6 +668,7 @@ function ExportPanel({
   const notes = [...preflight(doc, tt), ...lowRes];
 
   async function run(kind: Kind) {
+    if (kind !== "json" && !(await mayTake())) return; // the file to keep editing is theirs, always
     setBusy(kind);
     setMessage(tt("Preparing…"));
     try {
@@ -664,6 +682,7 @@ function ExportPanel({
       // A free tool export, counted by kind only (2026-10-09): tool_use with the
       // slug and the format, never a file name or anything typed.
       countExport(kind);
+      setDone(true);
     } catch (e) {
       setStatus(tt((e as Error).message || "Export failed"));
       setMessage(tt((e as Error).message || "Export failed"));
@@ -705,6 +724,7 @@ function ExportPanel({
         </li>
       </ul>
       <p className="ds-note">{tt("Everything is built in your browser. Nothing is uploaded.")}</p>
+      {done && tapCard && <TapCard place="after" lang={locale} card={ownCard(doc)} />}
     </Modal>
   );
 }
@@ -755,7 +775,7 @@ function preflight(doc: Design, tt: (s: string) => string): string[] {
   const { w, h } = doc.size!;
   const where = (i: number) => (cfg.faces.length > 1 ? ` (${tt(cfg.faces[i])})` : "");
   doc.slides.forEach((s, i) => {
-    const empty = s.els.filter((e) => e.type === "image" && !e.src).length;
+    const empty = s.els.filter((e) => e.type === "image" && !e.src && !e.paths).length;
     if (empty) out.push(`${empty} ${tt(empty === 1 ? "photo frame is empty" : "photo frames are empty")}${where(i)}. ${tt("Empty frames are left out of the file; whatever is behind them shows.")}`);
     if (cfg.print)
       for (const e of s.els) {

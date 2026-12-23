@@ -4,12 +4,12 @@ export default {
   locale: "en",
   title: "Free Pitch Deck Builder with PPTX Export | 3D3D",
   description:
-    "Build a free presentation with eight themes, charts, images and speaker notes. Download editable PPTX, PDF or HTML. Local editing, no signup.",
+    "Build a free presentation with eight themes, charts, images and speaker notes. Download editable PPTX, PDF or HTML. Local editing.",
   name: "Free Pitch Deck Builder",
   headline: "Make the case. Keep the file.",
   summary: "Arrange a presentation with charts, images, notes and editable exports.",
   answer:
-    "Build a free pitch deck in your browser using visual themes, your own images, charts and speaker notes. Nothing is uploaded. Arrange and duplicate slides, rehearse in presenter view, then download PowerPoint, PDF or HTML. The editable draft stays on this device, so save a backup before switching browsers or clearing storage.",
+    "Build a free pitch deck in your browser using visual themes, your own images, charts and speaker notes. Nothing is uploaded unless you ask for it. Arrange and duplicate slides, rehearse in presenter view, then download PowerPoint, PDF or HTML. The editable draft stays on this device, so save a backup before switching browsers or clearing storage.",
   steps: [
     "Choose a structure that fits the decision you need from the audience. Replace its prompts with your own facts, a clear problem, the proposed response and a specific next step. Keep detailed supporting material in notes.",
     "Select a theme and review the entire sequence. Drag slides into order or use the movement controls, duplicate a useful layout, and remove repetition. A consistent visual rhythm helps the audience compare related ideas.",

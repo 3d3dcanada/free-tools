@@ -2,40 +2,47 @@ import type { ToolGuide } from "../guide";
 export default {
   slug: "business-card",
   locale: "en",
-  title: "Free Business Card Maker: Print-Ready PDF, No Sign-Up",
+  title: "Free Business Card Maker: Print-Ready PDF, 17 Designs",
   description:
-    "Pick one of 17 designs, type your details, download a two-sided PDF ready for the printer, or a sheet of 10 to print at home. Free, no account, no watermark.",
+    "Pick one of 17 designs, type your details, download a two-sided PDF ready for the printer, or a sheet of 10 to print at home. Free, no watermark.",
   name: "Free Business Card Maker",
   headline: "Make a good introduction.",
-  summary: "Design two faces, add a contact QR and prepare a measured print PDF.",
+  summary: "Design both sides, add a code, and download a file a print shop can use.",
   answer:
-    "Design a free business card with a front and a back, your own details and a website or contact QR code. Nothing is uploaded. Choose US or European dimensions, pick one of 17 styles, and download a two-page print PDF with bleed and crop marks or a sheet of ten cards with cut marks. Check a printed sample before ordering a full set.",
+    "Make a two-sided business card for free. Type your details once, pick one of 17 designs, and download a PDF for a print shop or a sheet of ten to print at home. There is no watermark, and nothing is uploaded unless you ask for it.",
   steps: [
-    "Choose 3.5 by 2 inches or 85 by 55 millimetres before adding content. Select one of the 17 templates and decide what belongs on the front and what the back should help the recipient do.",
-    "Enter the name, role, business and useful contact details once; they fill both sides of every template. Drop in a logo or photo where you want it. Prefer one dependable contact channel over a crowded list of services, social handles and numbers that will soon become outdated.",
-    "Choose whether the QR code holds your website or your contact card, then check both sides. The export panel warns when words sit outside the safe line or the code is too small or too pale to scan.",
-    "Export the print PDF and verify that it contains two pages in the right order, or the 10-up sheet for a home or copy-shop printer. Confirm the trim, bleed, duplex orientation and crop-mark requirements with the printer, then approve a physical proof after testing the QR.",
+    "Pick the size first: 3.5 by 2 inches for Canada and the United States, or 85 by 55 mm for most of Europe. Then pick one of the 17 designs.",
+    "Type your name, what you do, your business and how to reach you, once. They fill both sides of every design, so you can switch designs and compare. Drop in a logo or a photo where you want it.",
+    "Choose what the QR code holds: your website or your contact card. The download window warns you when words sit too close to the cut, or when the code is too small or too pale to scan.",
+    "Download the print PDF for a print shop, or the sheet of ten for your own printer. Print one, hold it, scan the code, and order the rest after that.",
   ],
   sections: [
     {
-      heading: "Give each side a useful role",
+      heading: "What to put on a business card",
       paragraphs: [
-        "A card introduces a person and gives the recipient a practical way to reconnect. The front can establish the name and business, while the back offers contact details or a useful destination. Do not repeat every element on both sides simply because space is available. Decide which information someone needs immediately and which can live on the linked page or in the saved contact.",
-        "Names and company titles vary in length. A sample that looks balanced with a short name may need a different layout for a long one. Review the actual text, including accented characters and punctuation, on both sides. If a long name crowds a style, shorten it or choose another template; every template redraws with your details, so comparing them takes one click.",
+        "Your name, what you do, and one good way to reach you. For most people that is enough. Give the name the biggest letters, because that is what somebody looks for when they find the card a week later. A website earns its line too: you can change the page long after the cards are printed.",
+        "Use the back for something people can use, like the code, your opening hours or a blank line for an appointment. A long list of services and social accounts makes every line smaller, and then the phone number is hard to read. Check the design with your own name and its accents, because a long name can need a different design than the sample.",
       ],
     },
     {
-      heading: "Choose the right QR for the relationship",
+      heading: "The numbers a print shop asks for",
       paragraphs: [
-        "A website QR opens a page where you can maintain current information. A vCard QR places the contact fields directly inside the symbol, which can be convenient when a person wants to save a name and phone number. The contact code does not depend on a hosted profile, but printed phone numbers and email addresses cannot update themselves after a change. Pick the option that fits how the card will be used.",
-        "Leave a clear border around the symbol and keep its printed size large enough for the data it contains. A vCard with many fields can be denser than a short website URL. Test the exported code and the physical card, including the finished coating or texture. The local decoder confirms a clean image; the final material and recipient’s camera determine the real interaction.",
+        "The size is 3.5 by 2 inches or 85 by 55 mm. The bleed is 3 mm of colour past the edge, so a cut that lands a little off leaves no white line. The safe line is 1/8 of an inch inside the edge: keep words and codes inside it. The picture is 300 dots to the inch. The print PDF is made to those numbers, with crop marks, and the front and back are its two pages.",
+        "Keep the smallest line at 8 points or bigger. The maker tells you when a photo falls under 150 dots to the inch, because it will look soft on paper. The file uses screen colours (RGB). The shop turns them into ink, and a bright blue or green can come out duller, so ask to see a proof.",
       ],
     },
     {
-      heading: "Prepare the printer handoff",
+      heading: "How to print business cards at home",
       paragraphs: [
-        "Trim is the final card size. Bleed is artwork extending beyond that edge to tolerate normal cutting variation. The safe area keeps important text away from the cut, while crop marks help identify the trim. These are related but different boundaries. Ask the printer for their requirements, especially when they impose several cards on a larger sheet or request files without marks.",
-        "The print PDF has the two faces as two pages. The 10-up sheet places ten cards, two across and five down, on Letter for 3.5 by 2 inch cards or A4 for 85 by 55 mm cards, with cut marks and the backs on the second page. Front-to-back alignment and flipping direction depend on the printer’s duplex workflow, and the sheet has no bleed between cards, so cut on the marks. The output is RGB, so colour conversion is another production decision to confirm. Keep the design file, original logo and approved proof together.",
+        "Download the sheet of ten. It has cut marks, and the backs are on page two. Cards of 3.5 by 2 inches go on Letter paper, and cards of 85 by 55 mm go on A4. Print at 100% size, on the heaviest card stock your printer’s manual allows, and flip on the long edge.",
+        "Print one sheet first and hold it up to a window to see whether the two sides line up. The cards touch each other, so cut on the marks with a sharp knife and a steel ruler. If a dark colour runs to the edge of your design, a print shop gives a cleaner edge, because the home sheet has no bleed between the cards.",
+      ],
+    },
+    {
+      heading: "A website code, a contact code, or a tap",
+      paragraphs: [
+        "A website code opens a page, and you can change that page any time. A contact code holds your name and number inside the pattern itself. It needs no website, but it can never change once it is printed, and many details make the pattern dense. Print either one at least 15 mm wide, dark on light, with clear space around it.",
+        "There is a third way. A plastic card with a small chip inside opens your details when a phone touches it, with no app. 3D3D makes those, and you can see yours in 3D before you order.",
       ],
     },
   ],
@@ -48,29 +55,37 @@ export default {
   ],
   faqs: [
     {
-      q: "Can I design both sides for free?",
-      a: "Yes. All 17 templates include front and back editing, and the print PDF has two pages. There is no paid export tier or added watermark.",
+      q: "Is this business card maker really free?",
+      a: "Yes. All 17 designs, both sides and every kind of file are free, with no watermark. On 3d3d.ca you get one download a day, or as many as you like with a free account.",
     },
     {
-      q: "Which business-card size should I use?",
-      a: "Choose the size your printer and audience expect: 3.5 by 2 inches or 85 by 55 millimetres. They have different proportions, so review the design after switching.",
+      q: "What size is a business card?",
+      a: "In Canada and the United States, 3.5 by 2 inches. In most of Europe, 85 by 55 mm. The shapes differ a little, so look at your design again after you switch.",
     },
     {
-      q: "What does the export panel check?",
-      a: "It warns when words sit outside the safe line, a photo frame is empty, a photo will print soft or the QR code is small or pale. It does not block the download.",
+      q: "What files do I get?",
+      a: "A print PDF with the front, the back, 3 mm of bleed and crop marks. A sheet of ten for your own printer. And each side as a PNG, a JPG or an SVG, for an email signature or a website.",
     },
     {
-      q: "Can I change a printed vCard later?",
-      a: "No. The contact data is inside the printed symbol. Update the draft and print a new card, or use a website destination whose page you maintain.",
+      q: "Can I print the cards at home?",
+      a: "Yes. Use the sheet of ten: Letter paper for 3.5 by 2 inch cards, A4 for 85 by 55 mm. Print one two-sided test, flip on the long edge, and check that both sides line up before you print the rest.",
     },
     {
-      q: "Is this a sheet of cards ready for my home printer?",
-      a: "Use the 10-up sheet: ten cards on Letter (A4 for 85 by 55 mm), fronts on page one and backs on page two, with cut marks. Print one double-sided test, flipping on the long edge, and check the alignment before a full run.",
+      q: "How big should the QR code be?",
+      a: "At least 15 mm wide, dark on light. The maker warns you when it is smaller or too pale. Bigger is safer when the code holds a whole contact, so scan the printed card before you order a full set.",
     },
     {
-      q: "Does the PDF guarantee a perfect physical card?",
-      a: "No. It provides measured page boxes and checked layout. Paper, finishing, colour conversion, trimming and phone scanning still require a real production sample.",
+      q: "What does it check before I download?",
+      a: "It warns you when words sit outside the safe line, a photo frame is empty, a photo will print soft, or the code is small or pale. It never blocks the download.",
+    },
+    {
+      q: "Can I change my details after the cards are printed?",
+      a: "Not on the paper, and not in a contact code. Point the code at your website instead, and change the page when something changes.",
+    },
+    {
+      q: "Can a business card open my details with a tap?",
+      a: "Not a paper one from this maker. 3D3D also makes a plastic card with a chip inside: one tap opens your name, phone, email and website, with no app. The code on it works for phones that cannot read a chip.",
     },
   ],
-  service: { label: "Want them printed, or 3D-printed? 3D3D makes both", path: "/quote" },
+  service: { label: "Want a card people tap? See yours in 3D", path: "/tap-card-maker" },
 } satisfies ToolGuide;

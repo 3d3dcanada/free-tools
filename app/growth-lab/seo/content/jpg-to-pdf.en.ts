@@ -4,7 +4,7 @@ export default {
   locale: "en",
   title: "JPG to PDF, Free Letter-Size Document Maker | 3D3D",
   description:
-    "Turn JPEG photos or scans into an ordered PDF locally. Letter pages are selected; adjust margins, arrange images and download without an account.",
+    "Turn JPEG photos or scans into an ordered PDF locally. Letter pages are selected; adjust margins, arrange images and download.",
   name: "JPG to PDF",
   headline: "Put the photographed pages back together.",
   summary: "Make a Letter-size document from JPEG photos or scans.",

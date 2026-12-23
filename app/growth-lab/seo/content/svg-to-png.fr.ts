@@ -4,7 +4,7 @@ export default {
   locale: "fr",
   title: "Convertir SVG en PNG gratuitement | 3D3D",
   description:
-    "Transformez un SVG autonome en PNG sur votre appareil. Conservez la transparence, vérifiez les dimensions et téléchargez sans compte ni téléversement.",
+    "Transformez un SVG autonome en PNG sur votre appareil. Conservez la transparence, vérifiez les dimensions et téléchargez sans téléversement.",
   name: "Convertir SVG en PNG",
   headline: "Un dessin vectoriel, une copie en pixels.",
   summary: "Transformez les formes et textes SVG pris en charge en PNG transparent.",

@@ -29,7 +29,7 @@ and where its code is.
 <!-- tools:start -->
 | Screenshot | Tool |
 | --- | --- |
-| <a href="app/growth-lab/tools/business-card/"><img src="docs/screenshots/business-card.jpg" width="320" alt="Free Business Card Maker"></a> | **[Free Business Card Maker](app/growth-lab/tools/business-card/)**<br>Design two faces, add a contact QR and prepare a measured print PDF. |
+| <a href="app/growth-lab/tools/business-card/"><img src="docs/screenshots/business-card.jpg" width="320" alt="Free Business Card Maker"></a> | **[Free Business Card Maker](app/growth-lab/tools/business-card/)**<br>Design both sides, add a code, and download a file a print shop can use. |
 | <a href="app/growth-lab/tools/calendar-qr-code/"><img src="docs/screenshots/calendar-qr-code.jpg" width="320" alt="Free Calendar Event QR Generator"></a> | **[Free Calendar Event QR Generator](app/growth-lab/tools/calendar-qr-code/)**<br>Encode a local event record and verify the imported calendar time. |
 | <a href="app/growth-lab/tools/compress-image/"><img src="docs/screenshots/compress-image.jpg" width="320" alt="Free Image Compressor"></a> | **[Free Image Compressor](app/growth-lab/tools/compress-image/)**<br>Compare real bytes and visible quality before keeping a compressed image. |
 | <a href="app/growth-lab/tools/convert-image/"><img src="docs/screenshots/convert-image.jpg" width="320" alt="Free Image Converter"></a> | **[Free Image Converter](app/growth-lab/tools/convert-image/)**<br>Create a genuinely encoded image in the format your next application needs. |

@@ -9,7 +9,7 @@ export default {
   headline: "One page. A clear invitation.",
   summary: "Design a handout on a canvas with your words, photos and a QR code.",
   answer:
-    "Make a free flyer on a full design canvas: pick one of 13 templates, change the words on the page, drop in your own photo, then download a print PDF with 3 mm bleed and crop marks, a PNG or an SVG. Nothing is uploaded. Choose Letter, A4, A5 or half letter first, and keep words inside the dashed safe line shown on the page.",
+    "Make a free flyer on a full design canvas: pick one of 13 templates, change the words on the page, drop in your own photo, then download a print PDF with 3 mm bleed and crop marks, a PNG or an SVG. Nothing is uploaded unless you ask for it. Choose Letter, A4, A5 or half letter first, and keep words inside the dashed safe line shown on the page.",
   steps: [
     "Choose a paper size and one of the 13 templates that gives your main message enough room. An event announcement needs the event, date, venue and action; a business handout needs the offer, relevant detail and a way to respond.",
     "Click any text on the page to change it, or fill in the words panel. Drop your own photo onto a photo frame and check the crop and the amount of detail at the intended print size. Use the theme and colour controls to keep the text and its background clearly separated.",

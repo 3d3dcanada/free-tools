@@ -9,7 +9,7 @@ export default {
   headline: "Une date à garder dans le calendrier.",
   summary: "Encodez un événement local et contrôlez son horaire après l’importation.",
   answer:
-    "Créez gratuitement un QR de calendrier contenant un événement iCalendar avec titre, début, fin et lieu. Rien n’est transmis ni hébergé. Les horaires suivent l’heure locale de l’événement, sans fuseau intégré. Scannez le résultat et vérifiez l’entrée importée dans l’application de calendrier avant de distribuer l’invitation à votre public.",
+    "Créez gratuitement un QR de calendrier contenant un événement iCalendar avec titre, début, fin et lieu. Rien n’est transmis sans que vous le demandiez, ni hébergé. Les horaires suivent l’heure locale de l’événement, sans fuseau intégré. Scannez le résultat et vérifiez l’entrée importée dans l’application de calendrier avant de distribuer l’invitation à votre public.",
   steps: [
     "Nommez l’événement et saisissez son lieu. Utilisez l’heure locale du lieu et précisez le fuseau dans la description, surtout si des personnes participent à distance. Gardez également ces renseignements lisibles sur l’invitation.",
     "Réglez le début et la fin. Relisez le contenu VEVENT et corrigez toute erreur de date ou de lecture avant le téléchargement. Pour un événement qui passe minuit, vérifiez aussi la date de fin.",

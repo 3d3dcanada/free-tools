@@ -1,6 +1,7 @@
 import { useT, useLocale } from "./locale";
 import { useCallback, useEffect, useRef, useState, type ReactNode, type SetStateAction } from "react";
 import { useLocalDraft } from "./browser";
+import { FREE_LINE, mayTake } from "../../lib/free-tools-host";
 import { countExport } from "./tooluse";
 import ProjectLibrary from "./ProjectLibrary";
 import { ToolSlot } from "./chrome";
@@ -159,15 +160,11 @@ export function Pledge({ fr = false }: { fr?: boolean }) {
   const tr = useT();
 
   const locale = useLocale();
+  const french = fr || locale === "fr";
   return (
     <p className="pledge">
-      {fr || locale === "fr"
-        ? tr(
-            "Gratuit pour toujours. Sans compte, filigrane, essai ni expiration. Aucun fichier transmis: vos fichiers restent sur votre appareil.",
-          )
-        : tr(
-            "Free forever. No account, no watermark, no trial, no expiry. Nothing uploaded: your files never leave your device.",
-          )}
+      {FREE_LINE[french ? "fr" : "en"]}{" "}
+      {french ? "Sans filigrane ni expiration, et vos fichiers restent sur votre appareil." : "No watermark, no expiry, and your files never leave your device."}
     </p>
   );
 }
@@ -253,8 +250,9 @@ export function ExportBar({
   );
   async function run(name: string, task: () => Promise<void> | void) {
     setOpen(false);
-    setBusy(name);
     setMessage("");
+    if (!(await mayTake())) return;
+    setBusy(name);
     try {
       await task();
       setMessage(`${name}: ready.`);
@@ -327,12 +325,14 @@ export function DraftFiles<T>({
   onLoad,
   name,
   title,
+  pic,
 }: {
   value: T;
   valid: (v: unknown) => v is T;
   onLoad: (v: T) => void;
   name: string;
   title?: string;
+  pic?: () => Promise<HTMLCanvasElement | string | null>;
 }) {
-  return <ProjectLibrary value={value} valid={valid} onLoad={onLoad} name={name} defaultName={title} />;
+  return <ProjectLibrary value={value} valid={valid} onLoad={onLoad} name={name} defaultName={title} pic={pic} />;
 }

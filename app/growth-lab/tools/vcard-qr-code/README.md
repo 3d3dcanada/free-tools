@@ -6,7 +6,7 @@
 
 ## What it does
 
-Make a free vCard QR code so someone can add your details to an address book without retyping them. Your contact fields are encoded directly, and nothing is uploaded. Enter only information you intend to share, keep the card concise, and check the saved contact on a phone before printing.
+Make a free vCard QR code so someone can add your details to an address book without retyping them. Your contact fields are encoded directly, and nothing is uploaded unless you ask for it. Enter only information you intend to share, keep the card concise, and check the saved contact on a phone before printing.
 
 ## How to use it
 

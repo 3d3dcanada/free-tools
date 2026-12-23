@@ -4,6 +4,7 @@ import { useLocale } from "../../shared/locale";
 import { cleanSvgFragment } from "../../shared/safe-markup";
 import { dt } from "./i18n";
 import {
+  SYMBOL,
   dims,
   fontStack,
   paint,
@@ -444,14 +445,28 @@ export function ElementView({ deck, el, editing }: { deck: Deck; el: El; editing
             clipPath: clip,
             boxShadow: el.mask === "none" ? shadow : undefined,
             border: el.border && el.borderW ? `${el.borderW}px solid ${paint(deck, el.border)}` : undefined,
-            background: el.src
+            background: el.src || el.paths
               ? undefined
               : frame === "tint"
                 ? `${palette(deck).accent}24`
                 : `linear-gradient(135deg, ${palette(deck).accent}33, ${palette(deck).accent2}33)`,
           }}
         >
-          {!el.src && frame === "tint" ? (
+          {!el.src && el.paths ? (
+            <svg
+              viewBox="0 0 24 24"
+              width={Math.min(el.w, el.h) * SYMBOL}
+              height={Math.min(el.w, el.h) * SYMBOL}
+              fill="none"
+              stroke={paint(deck, el.color, "#111")}
+              strokeWidth={1.5}
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              style={{ display: "block", margin: "auto", height: "100%" }}
+              aria-hidden="true"
+              dangerouslySetInnerHTML={{ __html: cleanSvgFragment(el.paths) }}
+            />
+          ) : !el.src && frame === "tint" ? (
             <svg
               viewBox="0 0 24 24"
               width={Math.max(10, Math.min(el.w, el.h) * 0.22)}

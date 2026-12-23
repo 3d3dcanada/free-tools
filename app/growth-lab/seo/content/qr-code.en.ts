@@ -4,12 +4,12 @@ export default {
   locale: "en",
   title: "Free QR Code Generator, Static & No Expiry | 3D3D",
   description:
-    "Create and scan-check free static QR codes with logos, colours and contact options. Export SVG, PNG, PDF or EPS locally. No account or expiry.",
+    "Create and scan-check free static QR codes with logos, colours and contact options. Export SVG, PNG, PDF or EPS locally. No expiry.",
   name: "Free QR Code Generator",
   headline: "A code you can keep.",
   summary: "Style and verify static codes for links, contacts, networks and events.",
   answer:
-    "Create a free static QR code with your own colours, logo and caption, then download it as SVG, PNG, PDF or EPS. Nothing is uploaded. The code contains your chosen information directly, without a subscription redirect, scan tracking or expiry date. Use the built-in scan check before sharing your export.",
+    "Create a free static QR code with your own colours, logo and caption, then download it as SVG, PNG, PDF or EPS. Nothing is uploaded unless you ask for it. The code contains your chosen information directly, without a subscription redirect, scan tracking or expiry date. Use the built-in scan check before sharing your export.",
   steps: [
     "Choose the content type first. A website needs its complete address; a contact, network or event needs the relevant structured fields. Check spelling and include only information you intend the recipient to read.",
     "Set the foreground, background, dots and corners. Add a small logo if needed, then retain a clear border around the symbol. The editor increases error correction for a logo, but that does not guarantee every phone will scan it.",

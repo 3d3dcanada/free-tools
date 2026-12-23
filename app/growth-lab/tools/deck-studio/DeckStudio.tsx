@@ -1,6 +1,7 @@
 import { useCallback, useMemo, useRef, useState } from "react";
 import { useDT } from "./i18n";
 import { useLocale } from "../../shared/locale";
+import { mayTake } from "../../../lib/free-tools-host";
 import { countExport } from "../../shared/tooluse";
 import Inspector, { type InspectorTab } from "./Inspector";
 import { Modal } from "./controls";
@@ -162,7 +163,7 @@ export default function DeckStudio() {
       {/* 2026-11-11: no toolbar of its own. Undo, redo, Download and Projects sit in the tool's one bar;
           adding things is in Content; Present is on the stage; on a phone the sheet is Edit Settings. */}
       <History editor={{ undo, redo, canUndo: ed.canUndo, canRedo: ed.canRedo }} />
-      <ProjectLibrary value={deck} valid={isDeck} name="slide-decks" defaultName={deck.title} onLoad={d => { commit(d); setCur(0); setSel([]); }} />
+      <ProjectLibrary value={deck} valid={isDeck} name="slide-decks" defaultName={deck.title} pic={async () => (await import("./export")).slideCanvas(deck, deck.slides[0], 0.5)} onLoad={d => { commit(d); setCur(0); setSel([]); }} />
       <ToolSlot name="primary">
         <button type="button" onClick={() => setModal("export")}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14" /></svg>{tt("Download")}</button>
       </ToolSlot>
@@ -371,6 +372,7 @@ function ExportModal({
   const [busy, setBusy] = useState("");
   const [message, setMessage] = useState("");
   async function run(kind: "pptx" | "pdf" | "html" | "png" | "json") {
+    if (kind !== "json" && !(await mayTake())) return; // the file to keep editing is theirs, always
     setBusy(kind);
     setMessage(tt("Preparing…"));
     try {

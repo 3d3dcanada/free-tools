@@ -4,7 +4,7 @@ export default {
   locale: "en",
   title: "Merge PDF Files Free, No Uploads | 3D3D",
   description:
-    "Combine PDFs locally, inspect thumbnails and arrange pages before downloading one document. Free, no account, no watermark and no file upload.",
+    "Combine PDFs locally, inspect thumbnails and arrange pages before downloading one document. Free, no watermark and no file upload.",
   name: "Merge PDF Files",
   headline: "One document, in the right order.",
   summary: "Combine a set of PDFs and review the page sequence before export.",

@@ -5,7 +5,7 @@ import { useLocale, translate } from "../../shared/locale";
  * same pattern as shared/french: an English visitor's chunk carries no French dictionary.
  * `ui` is the interface, `content` the template text; anything missing falls back to English.
  */
-const FR = { ui: {} as Record<string, string>, content: {} as Record<string, string> };
+const FR: Record<"ui" | "content", Record<string, string>> = { ui: Object.create(null), content: Object.create(null) };
 export function addDeckFrench(ui: Record<string, string>, content: Record<string, string>) {
   Object.assign(FR.ui, ui);
   Object.assign(FR.content, content);

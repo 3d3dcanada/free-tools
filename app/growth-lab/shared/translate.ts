@@ -4,7 +4,8 @@ import type { Locale } from "../seo/guide";
 // read none of it. Each French route imports ./french first, which fills this table before
 // anything renders, on the server and in the browser. A French route without that import
 // shows English; scripts/audit/perf-budget.test.mjs fails on one.
-const frenchUi: Record<string, string> = {};
+// No built-in names on it: the word "constructor" on a French slide came back as a function and broke the page.
+const frenchUi: Record<string, string> = Object.create(null);
 export function addFrench(dict: Record<string, string>) {
   Object.assign(frenchUi, dict);
 }

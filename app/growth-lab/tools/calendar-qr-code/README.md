@@ -6,7 +6,7 @@
 
 ## What it does
 
-Create a free calendar QR code containing an iCalendar event with a title, start, end and location. Nothing is uploaded or hosted. Times use the event’s local clock, without an embedded time zone. Scan the result and verify the imported calendar time before sharing it with attendees.
+Create a free calendar QR code containing an iCalendar event with a title, start, end and location. Nothing is uploaded unless you ask for it, and nothing is hosted. Times use the event’s local clock, without an embedded time zone. Scan the result and verify the imported calendar time before sharing it with attendees.
 
 ## How to use it
 

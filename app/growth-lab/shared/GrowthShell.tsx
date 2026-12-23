@@ -49,7 +49,7 @@ function Shell({ path, children }: { path: string; children?: ReactNode }) {
             </a>
           ))}
           <span className="growth-bar-promise" aria-hidden="true">
-            {tr("Free · No Upload · No Account")}
+            {tr("Free · No Upload")}
           </span>
           <a
             className="growth-bar-lang"

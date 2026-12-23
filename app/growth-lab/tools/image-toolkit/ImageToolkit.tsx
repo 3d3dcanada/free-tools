@@ -1,6 +1,7 @@
 import { useLocale, useLocalLink, useT } from "../../shared/locale";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { download } from "../../shared/browser";
+import { mayTake } from "../../../lib/free-tools-host";
 import { History, useEditor } from "../../shared/kit";
 import {
   AddFiles,
@@ -312,6 +313,7 @@ export default function ImageToolkit({ mode, preset }: { mode: ImageMode; preset
   const formats = !["remove-background", "favicon-generator", "rounded-image"].includes(mode);
 
   async function save() {
+    if (!(await mayTake())) return;
     setSaving(true);
     setSaved("");
     try {

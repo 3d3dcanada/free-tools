@@ -42,8 +42,8 @@ export default function ToolGuide({ guide }: { guide: Guide }) {
                 <th scope="row">3D3D</th>
                 <td>
                   {fr
-                    ? "Traitement local gratuit, sans compte. Vous contrôlez les fichiers et leur diffusion. Les limites de cette page s’appliquent."
-                    : "Free local processing without an account. You control the files and their distribution. The limits described on this page apply."}
+                    ? "Traitement local gratuit. Vous contrôlez les fichiers et leur diffusion. Les limites de cette page s’appliquent."
+                    : "Free local processing. You control the files and their distribution. The limits described on this page apply."}
                 </td>
                 <td>{fr ? "L’outil ci-dessus" : "The tool above"}</td>
               </tr>

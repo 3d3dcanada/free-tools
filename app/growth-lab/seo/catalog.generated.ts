@@ -5,10 +5,10 @@ export const catalogs = {
       slug: "business-card",
       name: "Free Business Card Maker",
       short: "Free Business Card Maker",
-      title: "Free Business Card Maker: Print-Ready PDF, No Sign-Up",
+      title: "Free Business Card Maker: Print-Ready PDF, 17 Designs",
       description:
-        "Pick one of 17 designs, type your details, download a two-sided PDF ready for the printer, or a sheet of 10 to print at home. Free, no account, no watermark.",
-      summary: "Design two faces, add a contact QR and prepare a measured print PDF.",
+        "Pick one of 17 designs, type your details, download a two-sided PDF ready for the printer, or a sheet of 10 to print at home. Free, no watermark.",
+      summary: "Design both sides, add a code, and download a file a print shop can use.",
     },
     {
       slug: "calendar-qr-code",
@@ -106,7 +106,7 @@ export const catalogs = {
       short: "JPG to PDF",
       title: "JPG to PDF, Free Letter-Size Document Maker | 3D3D",
       description:
-        "Turn JPEG photos or scans into an ordered PDF locally. Letter pages are selected; adjust margins, arrange images and download without an account.",
+        "Turn JPEG photos or scans into an ordered PDF locally. Letter pages are selected; adjust margins, arrange images and download.",
       summary: "Make a Letter-size document from JPEG photos or scans.",
     },
     {
@@ -115,7 +115,7 @@ export const catalogs = {
       short: "Merge PDF Files",
       title: "Merge PDF Files Free, No Uploads | 3D3D",
       description:
-        "Combine PDFs locally, inspect thumbnails and arrange pages before downloading one document. Free, no account, no watermark and no file upload.",
+        "Combine PDFs locally, inspect thumbnails and arrange pages before downloading one document. Free, no watermark and no file upload.",
       summary: "Combine a set of PDFs and review the page sequence before export.",
     },
     {
@@ -169,7 +169,7 @@ export const catalogs = {
       short: "Free Pitch Deck Builder",
       title: "Free Pitch Deck Builder with PPTX Export | 3D3D",
       description:
-        "Build a free presentation with eight themes, charts, images and speaker notes. Download editable PPTX, PDF or HTML. Local editing, no signup.",
+        "Build a free presentation with eight themes, charts, images and speaker notes. Download editable PPTX, PDF or HTML. Local editing.",
       summary: "Arrange a presentation with charts, images, notes and editable exports.",
     },
     {
@@ -205,7 +205,7 @@ export const catalogs = {
       short: "Free QR Code Generator",
       title: "Free QR Code Generator, Static & No Expiry | 3D3D",
       description:
-        "Create and scan-check free static QR codes with logos, colours and contact options. Export SVG, PNG, PDF or EPS locally. No account or expiry.",
+        "Create and scan-check free static QR codes with logos, colours and contact options. Export SVG, PNG, PDF or EPS locally. No expiry.",
       summary: "Style and verify static codes for links, contacts, networks and events.",
     },
     {
@@ -223,7 +223,7 @@ export const catalogs = {
       short: "Free Receipt Generator",
       title: "Free Receipt Generator for Recorded Payments | 3D3D",
       description:
-        "Make a receipt PDF for a payment you actually received. Record amount, date and method, review the balance and download locally without an account.",
+        "Make a receipt PDF for a payment you actually received. Record amount, date and method, review the balance and download locally.",
       summary: "Prepare a receipt with an actual payment amount, date and method.",
     },
     {
@@ -250,7 +250,7 @@ export const catalogs = {
       short: "Round Image Corners",
       title: "Round Image Corners & Add Borders Free | 3D3D",
       description:
-        "Make rounded PNG images and add an inset border locally. Keep transparent corners, batch up to 20 images and download without an account.",
+        "Make rounded PNG images and add an inset border locally. Keep transparent corners, batch up to 20 images and download.",
       summary: "Round corners and add a border without changing the image dimensions.",
     },
     {
@@ -322,7 +322,7 @@ export const catalogs = {
       short: "Free Wi-Fi QR Code Generator",
       title: "Free Wi-Fi QR Code Generator for Guest Networks | 3D3D",
       description:
-        "Make a free Wi-Fi QR sign with your network name and password. Static, local and scan-checked. Download PNG, SVG or PDF without an account.",
+        "Make a free Wi-Fi QR sign with your network name and password. Static, local and scan-checked. Download PNG, SVG or PDF.",
       summary: "Make a readable guest-network sign with the exact connection details.",
     },
   ],
@@ -331,10 +331,10 @@ export const catalogs = {
       slug: "business-card",
       name: "Créateur de cartes de visite gratuit",
       short: "Créateur de cartes de visite gratuit",
-      title: "Carte de visite gratuite à imprimer, sans inscription",
+      title: "Carte de visite gratuite à imprimer, 17 modèles",
       description:
         "Choisissez parmi 17 modèles, entrez vos coordonnées et téléchargez un PDF recto verso prêt pour l’imprimeur ou une planche de 10. Gratuit, sans filigrane.",
-      summary: "Composez les deux faces, ajoutez un QR et préparez le PDF d’impression.",
+      summary: "Composez les deux faces, ajoutez un code et téléchargez un fichier prêt pour l’imprimeur.",
     },
     {
       slug: "calendar-qr-code",
@@ -432,7 +432,7 @@ export const catalogs = {
       short: "JPG en PDF",
       title: "JPG en PDF gratuit au format Letter | 3D3D",
       description:
-        "Réunissez des photos JPEG en PDF localement. Format Letter présélectionné, marges réglables et ordre des pages modifiable, sans compte ni téléversement.",
+        "Réunissez des photos JPEG en PDF localement. Format Letter présélectionné, marges réglables et ordre des pages modifiable, sans téléversement.",
       summary: "Préparez un document Letter à partir de photos ou de scans JPEG.",
     },
     {
@@ -441,7 +441,7 @@ export const catalogs = {
       short: "Fusionner des PDF",
       title: "Fusionner des PDF gratuitement et localement | 3D3D",
       description:
-        "Réunissez vos PDF sur votre appareil. Vérifiez les pages, corrigez leur ordre et téléchargez un document sans compte, filigrane ni téléversement.",
+        "Réunissez vos PDF sur votre appareil. Vérifiez les pages, corrigez leur ordre et téléchargez un document sans filigrane ni téléversement.",
       summary: "Réunissez plusieurs PDF et vérifiez la séquence des pages.",
     },
     {
@@ -486,7 +486,7 @@ export const catalogs = {
       short: "Convertir PDF en JPG",
       title: "PDF en JPG gratuit, aperçus de pages | 3D3D",
       description:
-        "Créez des aperçus JPEG de vos PDF sur votre appareil. Choisissez les pages et la résolution, puis téléchargez un ZIP sans compte ni téléversement.",
+        "Créez des aperçus JPEG de vos PDF sur votre appareil. Choisissez les pages et la résolution, puis téléchargez un ZIP sans téléversement.",
       summary: "Rendez les pages PDF en images JPEG pour une destination compatible.",
     },
     {
@@ -495,7 +495,7 @@ export const catalogs = {
       short: "Créateur de présentations gratuit",
       title: "Présentation gratuite avec export PowerPoint | 3D3D",
       description:
-        "Créez une présentation avec huit thèmes, graphiques, images et notes. Téléchargez PPTX, PDF ou HTML gratuitement, sans compte ni téléversement.",
+        "Créez une présentation avec huit thèmes, graphiques, images et notes. Téléchargez PPTX, PDF ou HTML gratuitement, sans téléversement.",
       summary: "Organisez vos diapositives, graphiques et notes, puis exportez un fichier modifiable.",
     },
     {
@@ -531,7 +531,7 @@ export const catalogs = {
       short: "Générateur de code QR gratuit",
       title: "Générateur QR gratuit, sans expiration | 3D3D",
       description:
-        "Créez et vérifiez des codes QR statiques avec couleurs, logo et contacts. Export SVG, PNG, PDF ou EPS local, sans compte ni expiration.",
+        "Créez et vérifiez des codes QR statiques avec couleurs, logo et contacts. Export SVG, PNG, PDF ou EPS local, sans expiration.",
       summary: "Créez des codes statiques pour des liens, contacts, réseaux et événements.",
     },
     {
@@ -549,7 +549,7 @@ export const catalogs = {
       short: "Générateur de reçus gratuit",
       title: "Générateur de reçus gratuit et local | 3D3D",
       description:
-        "Créez un reçu PDF pour un paiement réellement reçu. Notez montant, date et mode, vérifiez le solde et téléchargez localement sans compte.",
+        "Créez un reçu PDF pour un paiement réellement reçu. Notez montant, date et mode, vérifiez le solde et téléchargez localement.",
       summary: "Préparez un reçu avec le montant, la date et le mode du paiement.",
     },
     {
@@ -603,7 +603,7 @@ export const catalogs = {
       short: "Numéros et marques sur PDF",
       title: "Numéroter et marquer un PDF gratuitement | 3D3D",
       description:
-        "Ajoutez des numéros de page, un texte ou une image à un PDF localement. Réglez position et opacité, vérifiez l’aperçu et téléchargez sans compte.",
+        "Ajoutez des numéros de page, un texte ou une image à un PDF localement. Réglez position et opacité, vérifiez l’aperçu et téléchargez.",
       summary: "Ajoutez une suite de numéros ou une marque visible aux pages PDF.",
     },
     {
@@ -612,7 +612,7 @@ export const catalogs = {
       short: "Convertir SVG en PNG",
       title: "Convertir SVG en PNG gratuitement | 3D3D",
       description:
-        "Transformez un SVG autonome en PNG sur votre appareil. Conservez la transparence, vérifiez les dimensions et téléchargez sans compte ni téléversement.",
+        "Transformez un SVG autonome en PNG sur votre appareil. Conservez la transparence, vérifiez les dimensions et téléchargez sans téléversement.",
       summary: "Transformez les formes et textes SVG pris en charge en PNG transparent.",
     },
     {
@@ -648,7 +648,7 @@ export const catalogs = {
       short: "Générateur de QR Wi-Fi gratuit",
       title: "Code QR Wi-Fi gratuit pour vos invités | 3D3D",
       description:
-        "Créez un QR Wi-Fi avec le nom du réseau et son mot de passe. Vérification et export PNG, SVG ou PDF locaux, sans compte ni expiration.",
+        "Créez un QR Wi-Fi avec le nom du réseau et son mot de passe. Vérification et export PNG, SVG ou PDF locaux, sans expiration.",
       summary: "Préparez une affiche lisible avec les paramètres exacts du réseau invité.",
     },
   ],

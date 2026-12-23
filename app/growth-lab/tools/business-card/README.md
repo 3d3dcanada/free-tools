@@ -1,19 +1,19 @@
 # Free Business Card Maker
 
-> Design two faces, add a contact QR and prepare a measured print PDF.
+> Design both sides, add a code, and download a file a print shop can use.
 
 ![business-card](../../../../docs/screenshots/business-card.jpg)
 
 ## What it does
 
-Design a free business card with a front and a back, your own details and a website or contact QR code. Nothing is uploaded. Choose US or European dimensions, pick one of 17 styles, and download a two-page print PDF with bleed and crop marks or a sheet of ten cards with cut marks. Check a printed sample before ordering a full set.
+Make a two-sided business card for free. Type your details once, pick one of 17 designs, and download a PDF for a print shop or a sheet of ten to print at home. There is no watermark, and nothing is uploaded unless you ask for it.
 
 ## How to use it
 
-1. Choose 3.5 by 2 inches or 85 by 55 millimetres before adding content. Select one of the 17 templates and decide what belongs on the front and what the back should help the recipient do.
-2. Enter the name, role, business and useful contact details once; they fill both sides of every template. Drop in a logo or photo where you want it. Prefer one dependable contact channel over a crowded list of services, social handles and numbers that will soon become outdated.
-3. Choose whether the QR code holds your website or your contact card, then check both sides. The export panel warns when words sit outside the safe line or the code is too small or too pale to scan.
-4. Export the print PDF and verify that it contains two pages in the right order, or the 10-up sheet for a home or copy-shop printer. Confirm the trim, bleed, duplex orientation and crop-mark requirements with the printer, then approve a physical proof after testing the QR.
+1. Pick the size first: 3.5 by 2 inches for Canada and the United States, or 85 by 55 mm for most of Europe. Then pick one of the 17 designs.
+2. Type your name, what you do, your business and how to reach you, once. They fill both sides of every design, so you can switch designs and compare. Drop in a logo or a photo where you want it.
+3. Choose what the QR code holds: your website or your contact card. The download window warns you when words sit too close to the cut, or when the code is too small or too pale to scan.
+4. Download the print PDF for a print shop, or the sheet of ten for your own printer. Print one, hold it, scan the code, and order the rest after that.
 
 ## In this repository
 

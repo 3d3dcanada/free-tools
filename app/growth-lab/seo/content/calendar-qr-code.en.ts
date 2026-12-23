@@ -7,7 +7,7 @@ export default {
   description:
     "Encode an event as a static iCalendar QR. Set the title, local start and end, and location. Free local SVG, PNG and PDF exports with scan checks.",
   answer:
-    "Create a free calendar QR code containing an iCalendar event with a title, start, end and location. Nothing is uploaded or hosted. Times use the event’s local clock, without an embedded time zone. Scan the result and verify the imported calendar time before sharing it with attendees.",
+    "Create a free calendar QR code containing an iCalendar event with a title, start, end and location. Nothing is uploaded unless you ask for it, and nothing is hosted. Times use the event’s local clock, without an embedded time zone. Scan the result and verify the imported calendar time before sharing it with attendees.",
   steps: [
     "Name the event and enter its location. Use the local clock time at the venue and state the time zone in the description, especially for remote attendees.",
     "Set the local start and end in the editor. Review the encoded VEVENT and resolve any validation or scan error before downloading.",

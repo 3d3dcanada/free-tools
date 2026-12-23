@@ -92,7 +92,7 @@ export const frenchUi: Record<string, string> = {
   Business: "Entreprise",
   "Free Tools": "Outils gratuits",
   "Free tools and academy": "Outils gratuits et académie",
-  "Free · No Upload · No Account": "Gratuit · Aucun envoi · Aucun compte",
+  "Free · No Upload": "Gratuit · Aucun envoi",
   "Rather we just made it for you?": "Vous préférez qu’on le fabrique pour vous?",
   "These tools are free and stay free. When the job is bigger than a browser tab, 3D3D prints, models and builds it.":
     "Ces outils sont gratuits et le resteront. Quand le travail dépasse un onglet de navigateur, 3D3D l’imprime, le modélise et le construit.",
@@ -108,8 +108,6 @@ export const frenchUi: Record<string, string> = {
   "Each file must be smaller than 100 MB.": "Chaque fichier doit faire moins de 100 Mo.",
   "Choose from your device, or drop files here.":
     "Choisissez sur votre appareil, ou déposez les fichiers ici.",
-  "Free forever. No account, no watermark, no trial, no expiry. Nothing uploaded: your files never leave your device.":
-    "Gratuit pour toujours. Sans compte, filigrane, essai ni expiration. Aucun fichier transmis: vos fichiers restent sur votre appareil.",
   "Preparing…": "Préparation…",
   "Save or restore an editable draft": "Sauvegarder ou restaurer un brouillon modifiable",
   "Save Editable Draft": "Sauvegarder le brouillon modifiable",

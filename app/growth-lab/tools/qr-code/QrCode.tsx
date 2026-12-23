@@ -1,6 +1,7 @@
 import { useT, useLocale } from "../../shared/locale";
 import { useEffect, useState } from "react";
 import { download, imageFile } from "../../shared/browser";
+import { mayTake } from "../../../lib/free-tools-host";
 import { countExport } from "../../shared/tooluse";
 import { DraftFiles, DropZone, ExportBar, History, useEditor } from "../../shared/kit";
 import BrandProfile from "../../shared/BrandProfile";
@@ -123,7 +124,7 @@ export default function QrCode({ intent }: { intent?: QrKind }) {
       <History editor={editor} />
       <div className="two-column qr-workspace">
         <div className="controls">
-          <DraftFiles value={tag} valid={isTag} onLoad={setTag} name="qr-draft" title={tag.label} />
+          <DraftFiles value={tag} valid={isTag} onLoad={setTag} name="qr-draft" title={tag.label} pic={async () => (svg ? `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}` : null)} />
             <BrandProfile applyLabel="Apply Contact & Brand" onApply={b => {
               const [first = "", ...last] = b.name.trim().split(/\s+/);
               setTag({ ...tag, fields: { ...tag.fields, first, last: last.join(" "), company: b.company, phone: b.phone, email: b.email, url: b.website, address: b.address },
@@ -490,6 +491,7 @@ export default function QrCode({ intent }: { intent?: QrKind }) {
               label={tr("Batch CSV")}
               accept=".csv,text/csv"
               onFiles={async ([file]) => {
+                if (!(await mayTake())) return;
                 const rows = parseCsv(await file.text());
                 const { default: JSZip } = await import("jszip");
                 const zip = new JSZip();

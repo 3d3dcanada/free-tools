@@ -4,7 +4,7 @@ export default {
   locale: "en",
   title: "Round Image Corners & Add Borders Free | 3D3D",
   description:
-    "Make rounded PNG images and add an inset border locally. Keep transparent corners, batch up to 20 images and download without an account.",
+    "Make rounded PNG images and add an inset border locally. Keep transparent corners, batch up to 20 images and download.",
   name: "Round Image Corners",
   headline: "Softer corners. A clean edge.",
   summary: "Round corners and add a border without changing the image dimensions.",

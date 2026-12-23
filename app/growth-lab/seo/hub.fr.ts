@@ -4,12 +4,12 @@ export default {
   locale: "fr",
   title: "Outils gratuits: création, fichiers et impression 3D | 3D3D",
   description:
-    "Choisissez un outil local pour QR, visuels, images, PDF, documents et impression 3D. Sans compte, filigrane, essai ni téléversement.",
+    "Choisissez un outil local pour QR, visuels, images, PDF, documents et impression 3D. Sans filigrane, essai ni téléversement.",
   name: "Outils gratuits dans le navigateur",
   headline: "Créez quelque chose d’utile.",
   summary: "Un atelier local pour les visuels, les documents et la préparation 3D.",
   answer:
-    "Utilisez des outils gratuits pour créer QR, présentations, affiches, cartes et documents commerciaux, traiter des images ou PDF et préparer une impression 3D. Recherchez le travail voulu, ouvrez l’éditeur correspondant et téléchargez le résultat. Aucun compte n’est nécessaire, vos fichiers ne sont pas téléversés et il n’y a ni essai, ni filigrane, ni expiration.",
+    "Utilisez des outils gratuits pour créer QR, présentations, affiches, cartes et documents commerciaux, traiter des images ou PDF et préparer une impression 3D. Recherchez le travail voulu, ouvrez l’éditeur correspondant et téléchargez le résultat. Vos fichiers ne sont pas téléversés et il n’y a ni essai, ni filigrane, ni expiration.",
   steps: [
     "Recherchez une tâche, comme Wi-Fi, redimensionnement, facture ou STL, ou choisissez une catégorie. La description de chaque outil précise son résultat. Une page consacrée à un besoin précis ouvre l’éditeur avec les réglages adaptés à ce départ.",
     "Examinez l’exemple initial et les limites d’entrée. Ajoutez vos textes ou fichiers, modifiez les commandes utiles et regardez l’aperçu. Conservez les sources pour les comparer aux nouveaux résultats sans perdre le point de départ.",
@@ -44,8 +44,8 @@ export default {
   ],
   faqs: [
     {
-      q: "Faut-il créer un compte?",
-      a: "Non. Les outils fonctionnent sans inscription, essai ou déblocage payant. Les résultats téléchargés ne reçoivent pas de filigrane 3D3D.",
+      q: "Les outils ajoutent-ils un filigrane?",
+      a: "Non. Ce que vous téléchargez est propre, sans essai ni déblocage payant.",
     },
     {
       q: "Les sources sont-elles envoyées à un serveur?",

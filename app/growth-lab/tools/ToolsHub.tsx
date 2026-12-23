@@ -117,7 +117,7 @@ function Hub({ guide }: { guide: Guide }) {
       <div className="hub-top hub-ink">
       <header className="hub-head">
         <h1>{guide.headline}</h1>
-        <p>{tr("Pick a tool. It opens ready to use, and nothing leaves your device.")}</p>
+        <p>{tr("Pick a tool. It opens ready to use. Your files stay on your device.")}</p>
       </header>
       <div className="hub-find">
         <span aria-hidden="true">

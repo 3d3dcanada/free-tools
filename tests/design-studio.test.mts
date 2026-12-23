@@ -9,6 +9,7 @@
  * Run: npm test (tests/run.mjs bundles and runs every test file).
  */
 import assert from "node:assert/strict";
+import "../app/growth-lab/tools/design-studio/french";
 import { STUDIOS, buildDesign, normalizeCard, readSeller, reflow, templatesOf, type Design, type StudioId } from "../app/growth-lab/tools/design-studio/model";
 import { shape, type El } from "../app/growth-lab/tools/deck-studio/model";
 import { CONTENT_FR } from "../app/growth-lab/tools/design-studio/content-fr";

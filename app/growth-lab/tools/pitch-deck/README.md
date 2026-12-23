@@ -6,7 +6,7 @@
 
 ## What it does
 
-Build a free pitch deck in your browser using visual themes, your own images, charts and speaker notes. Nothing is uploaded. Arrange and duplicate slides, rehearse in presenter view, then download PowerPoint, PDF or HTML. The editable draft stays on this device, so save a backup before switching browsers or clearing storage.
+Build a free pitch deck in your browser using visual themes, your own images, charts and speaker notes. Nothing is uploaded unless you ask for it. Arrange and duplicate slides, rehearse in presenter view, then download PowerPoint, PDF or HTML. The editable draft stays on this device, so save a backup before switching browsers or clearing storage.
 
 ## How to use it
 

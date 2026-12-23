@@ -1,12 +1,15 @@
 import { useState } from "react";
+import { KeepWork } from "../../lib/free-tools-host";
 import { download } from "./browser";
 import Dialog from "./Dialog";
 import { ToolSlot } from "./chrome";
 import { useLocale, useT } from "./locale";
 import { changeLibrary, checkRevision, isLibrary, projectKey, projectName, readLibrary, type Project } from "./projects";
 
-export default function ProjectLibrary<T>({ value, valid, onLoad, name, label = "Projects & Backups", defaultName }: {
+export default function ProjectLibrary<T>({ value, valid, onLoad, name, label = "Projects & Backups", defaultName, pic }: {
   value: T; valid: (v: unknown) => v is T; onLoad: (v: T) => void; name: string; label?: string; defaultName?: string;
+  /** A picture of the work for the list in the account. */
+  pic?: () => Promise<HTMLCanvasElement | string | null>;
 }) {
   const tr = useT(), locale = useLocale();
   const [open, setOpen] = useState(false), [title, setTitle] = useState(defaultName?.slice(0, 100) || name);
@@ -33,7 +36,15 @@ export default function ProjectLibrary<T>({ value, valid, onLoad, name, label = 
     }
     onLoad(next); setOpen(false);
   };
+  /** Work from the account takes the screen. What was there waits in one recovery copy. */
+  const bring = (next: T) => {
+    try { update(p => [...p.filter(x => x.id !== "before-open"), { ...snapshot(), id: "before-open", name: `${projectName(title).slice(0, 65)} · ${tr("Recovery copy")}` }]); }
+    catch { if (!window.confirm(tr("A recovery copy could not be saved. Open anyway? Download your current draft first if you need to keep it."))) return false; }
+    onLoad(next);
+    return true;
+  };
   return <>
+    <KeepWork onDevice kind={name} name={defaultName?.trim() || ""} value={value} valid={valid} onLoad={bring} pic={pic} lang={locale} />
     <ToolSlot name="menu">
       <button type="button" onClick={() => { refresh(); if (defaultName?.trim()) setTitle(defaultName.slice(0, 100)); setOpen(true); }} aria-haspopup="dialog">{tr(label)}</button>
     </ToolSlot>

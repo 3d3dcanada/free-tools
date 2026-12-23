@@ -4,7 +4,7 @@ export default {
   locale: "en",
   title: "Free Receipt Generator for Recorded Payments | 3D3D",
   description:
-    "Make a receipt PDF for a payment you actually received. Record amount, date and method, review the balance and download locally without an account.",
+    "Make a receipt PDF for a payment you actually received. Record amount, date and method, review the balance and download locally.",
   name: "Free Receipt Generator",
   headline: "Record the payment that happened.",
   summary: "Prepare a receipt with an actual payment amount, date and method.",

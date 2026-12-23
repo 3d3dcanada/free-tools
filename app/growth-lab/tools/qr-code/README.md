@@ -6,7 +6,7 @@
 
 ## What it does
 
-Create a free static QR code with your own colours, logo and caption, then download it as SVG, PNG, PDF or EPS. Nothing is uploaded. The code contains your chosen information directly, without a subscription redirect, scan tracking or expiry date. Use the built-in scan check before sharing your export.
+Create a free static QR code with your own colours, logo and caption, then download it as SVG, PNG, PDF or EPS. Nothing is uploaded unless you ask for it. The code contains your chosen information directly, without a subscription redirect, scan tracking or expiry date. Use the built-in scan check before sharing your export.
 
 ## How to use it
 

@@ -1,17 +1,18 @@
 import { useState } from "react";
+import { KeepBrand } from "../../lib/free-tools-host";
 import { imageFile, useLocalDraft } from "./browser";
 import { brandFields, brandLimits, emptyBrand, isBrand, type Brand } from "./brand";
 import Dialog from "./Dialog";
 import { ToolChrome, ToolSlot } from "./chrome";
 import { DraftRecovery } from "./kit";
-import { useT } from "./locale";
+import { useLocale, useT } from "./locale";
 import ProjectLibrary from "./ProjectLibrary";
 
 const labels = { name: "Name", role: "Role", company: "Business", email: "Email", phone: "Phone", website: "Website", address: "Address", tagline: "Tagline" };
 export default function BrandProfile({ onApply, applyLabel, onLogo }: {
   onApply: (brand: Brand) => void; applyLabel: string; onLogo?: (src: string) => void;
 }) {
-  const tr = useT();
+  const tr = useT(), locale = useLocale();
   const draft = useLocalDraft("3d3d:brand:v1", emptyBrand, isBrand);
   const [open, setOpen] = useState(false), [error, setError] = useState("");
   const b = draft.value;
@@ -24,6 +25,7 @@ export default function BrandProfile({ onApply, applyLabel, onLogo }: {
         <header><div><h2>{tr("My Brand")}</h2><p className="fine">{tr("Reuse your details, colours and logo across tools. Changes apply only when you choose an action below.")}</p></div><button type="button" aria-label={tr("Close")} onClick={() => setOpen(false)}>×</button></header>
         <div className="library-body">
           {draft.blocked && <DraftRecovery recover={draft.recover} resume={draft.resume} />}
+          {open && !draft.blocked && <KeepBrand value={b} onLoad={draft.setValue} lang={locale} />}
           <div className="brand-fields">{brandFields.map(k => <label key={k}>{tr(labels[k])}<input maxLength={brandLimits[k]} value={b[k]} onChange={e => draft.setValue({ ...b, [k]: e.target.value })} /></label>)}</div>
           <div className="brand-colours">{([['accent', 'Accent'], ['ink', 'Text Colour'], ['paper', 'Background Colour']] as const).map(([k, label]) => <label key={k}>{tr(label)}<input type="color" value={b[k]} onChange={e => draft.setValue({ ...b, [k]: e.target.value })} /></label>)}</div>
           <label>{tr("Logo")}<input type="file" accept="image/png,image/jpeg,image/webp" onChange={async e => {

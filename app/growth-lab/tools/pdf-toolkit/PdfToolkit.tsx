@@ -1,6 +1,7 @@
 import { useLocale, useT } from "../../shared/locale";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { download, imageFile } from "../../shared/browser";
+import { mayTake } from "../../../lib/free-tools-host";
 import { History, useEditor } from "../../shared/kit";
 import {
   AddFiles,
@@ -436,7 +437,7 @@ export default function PdfToolkit({
   };
 
   async function save() {
-    if (exportJob.current) return;
+    if (exportJob.current || !(await mayTake()) || exportJob.current) return;
     const controller = new AbortController(); exportJob.current = controller;
     const signal = controller.signal;
     const outputFile: typeof download = (...args) => {

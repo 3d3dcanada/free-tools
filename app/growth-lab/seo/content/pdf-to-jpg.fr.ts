@@ -4,7 +4,7 @@ export default {
   locale: "fr",
   title: "PDF en JPG gratuit, aperçus de pages | 3D3D",
   description:
-    "Créez des aperçus JPEG de vos PDF sur votre appareil. Choisissez les pages et la résolution, puis téléchargez un ZIP sans compte ni téléversement.",
+    "Créez des aperçus JPEG de vos PDF sur votre appareil. Choisissez les pages et la résolution, puis téléchargez un ZIP sans téléversement.",
   name: "Convertir PDF en JPG",
   headline: "Un aperçu JPEG prêt à être utilisé.",
   summary: "Rendez les pages PDF en images JPEG pour une destination compatible.",

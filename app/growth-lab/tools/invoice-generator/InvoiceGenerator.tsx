@@ -1,5 +1,5 @@
 import { useT, useLocale, translate } from "../../shared/locale";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { download, imageFile } from "../../shared/browser";
 import { SendBill } from "../../../lib/free-tools-host";
 import { DraftFiles, DropZone, ExportBar, History, useEditor } from "../../shared/kit";
@@ -92,9 +92,16 @@ export default function InvoiceGenerator({
       setNotice("Original saved in Projects & Backups. Review the new number, dates and payment details before issuing.");
     } catch (e) { setNotice((e as Error).message); }
   };
+  // Dating the sample stores it, so an untouched one from an earlier visit would keep that day: on opening it gets today's.
+  const opened = useRef(false);
   useEffect(() => {
-    if (editor.ready && !b.date)
+    if (!editor.ready) return;
+    const undated = JSON.stringify({ ...state, bill: { ...b, date: "" } });
+    const untouched = !opened.current && [sampleFor("en"), sampleFor("fr")].some((s) => JSON.stringify(s) === undated);
+    opened.current = true;
+    if (!b.date || (untouched && b.date !== localDate()))
       editor.setValue((s) => ({ ...s, bill: { ...s.bill, date: localDate() } }));
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- only on opening, and when the date is emptied
   }, [editor.ready, b.date, editor.setValue]);
   let calculated: ReturnType<typeof totals> | undefined;
   const problem = exportProblem(b);

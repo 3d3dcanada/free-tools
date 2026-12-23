@@ -4,7 +4,7 @@ export default {
   locale: "fr",
   title: "Générateur de reçus gratuit et local | 3D3D",
   description:
-    "Créez un reçu PDF pour un paiement réellement reçu. Notez montant, date et mode, vérifiez le solde et téléchargez localement sans compte.",
+    "Créez un reçu PDF pour un paiement réellement reçu. Notez montant, date et mode, vérifiez le solde et téléchargez localement.",
   name: "Générateur de reçus gratuit",
   headline: "Consignez le paiement réellement reçu.",
   summary: "Préparez un reçu avec le montant, la date et le mode du paiement.",

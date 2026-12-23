@@ -110,6 +110,9 @@ export type ImageEl = Base & {
   border: Paint | "";
   borderW: number;
   mask: "none" | "circle" | "arch" | "blob";
+  /** A drawn symbol (an icon's own markup) and its colour, shown and printed while the frame has no photo. */
+  paths?: string;
+  color?: Paint;
 };
 /** `paths` is the icon's own SVG markup, so a saved deck renders without the icon library. */
 export type IconEl = Base & {
@@ -249,6 +252,8 @@ export function palette(deck: Deck): Record<Token, string> {
 /** The canvas in design units: a slide ratio, or a page size. */
 export const dims = (d: Pick<Deck, "ratio" | "size">) => d.size ?? RATIOS[d.ratio];
 
+/** How much of an empty photo frame its symbol fills. */
+export const SYMBOL = 0.56;
 const luma = (hex: string) => {
   const c = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((v) => (v <= 0.04 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4));
   return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
@@ -429,7 +434,7 @@ function safeEl(e: Record<string, unknown>): boolean {
   if (!ID.test(String(e.id))) return false;
   for (const k of PAINT_KEYS) if (k in e && typeof e[k] === "string" && !PAINT.test(e[k] as string)) return false;
   if (e.type === "image" && !DATA_IMAGE.test(String(e.src))) return false;
-  if (e.type === "icon" && (typeof e.paths !== "string" || e.paths.length > 20000 || !ICON_MARKUP.test(e.paths))) return false;
+  if ((e.type === "icon" || (e.type === "image" && e.paths !== undefined)) && (typeof e.paths !== "string" || e.paths.length > 20000 || !ICON_MARKUP.test(e.paths))) return false;
   for (const k of NUMERIC_KEYS) if (k in e && !finite(e[k])) return false;
   for (const k of BOOLEAN_KEYS) if (k in e && typeof e[k] !== "boolean") return false;
   for (const [k, allowed] of Object.entries(ENUMS)) if (k in e && !allowed.includes(String(e[k]))) return false;

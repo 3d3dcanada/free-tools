@@ -4,12 +4,12 @@ export default {
   locale: "fr",
   title: "Présentation gratuite avec export PowerPoint | 3D3D",
   description:
-    "Créez une présentation avec huit thèmes, graphiques, images et notes. Téléchargez PPTX, PDF ou HTML gratuitement, sans compte ni téléversement.",
+    "Créez une présentation avec huit thèmes, graphiques, images et notes. Téléchargez PPTX, PDF ou HTML gratuitement, sans téléversement.",
   name: "Créateur de présentations gratuit",
   headline: "Exposez votre idée. Gardez le fichier.",
   summary: "Organisez vos diapositives, graphiques et notes, puis exportez un fichier modifiable.",
   answer:
-    "Créez gratuitement une présentation dans votre navigateur avec des thèmes visuels, vos images, des graphiques et des notes. Aucun fichier n’est transmis. Réorganisez les diapositives, répétez en mode présentateur, puis téléchargez un fichier PowerPoint, PDF ou HTML. Le brouillon reste sur cet appareil: sauvegardez-le avant de changer de navigateur.",
+    "Créez gratuitement une présentation dans votre navigateur avec des thèmes visuels, vos images, des graphiques et des notes. Rien n’est transmis sans que vous le demandiez. Réorganisez les diapositives, répétez en mode présentateur, puis téléchargez un fichier PowerPoint, PDF ou HTML. Le brouillon reste sur cet appareil: sauvegardez-le avant de changer de navigateur.",
   steps: [
     "Choisissez une structure adaptée à la décision attendue du public. Remplacez les consignes par vos faits, le problème, la réponse proposée et une prochaine étape précise. Réservez les détails complémentaires aux notes du présentateur.",
     "Sélectionnez un thème et relisez l’ensemble. Déplacez les diapositives par glisser-déposer ou avec les commandes prévues, dupliquez une disposition utile et retirez les répétitions. Une présentation cohérente facilite la comparaison des idées.",

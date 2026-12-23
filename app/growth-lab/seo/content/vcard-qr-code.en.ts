@@ -7,7 +7,7 @@ export default {
   description:
     "Create a free static vCard QR with your name, phone, email and website. Preview, scan-check and download locally without a contact hosting service.",
   answer:
-    "Make a free vCard QR code so someone can add your details to an address book without retyping them. Your contact fields are encoded directly, and nothing is uploaded. Enter only information you intend to share, keep the card concise, and check the saved contact on a phone before printing.",
+    "Make a free vCard QR code so someone can add your details to an address book without retyping them. Your contact fields are encoded directly, and nothing is uploaded unless you ask for it. Enter only information you intend to share, keep the card concise, and check the saved contact on a phone before printing.",
   steps: [
     "Enter the contact’s first and last name, then add the useful phone, email, company and website fields. Omit private details from a public business card.",
     "Review the generated vCard payload and scan result. Longer contact records need more QR modules and more physical space on a printed card.",

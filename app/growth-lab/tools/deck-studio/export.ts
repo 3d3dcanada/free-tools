@@ -1,6 +1,7 @@
 import { download, svgPng } from "../../shared/browser";
 import { cleanSvgFragment } from "../../shared/safe-markup";
 import {
+  SYMBOL,
   dims,
   fontFor,
   fontId,
@@ -48,8 +49,14 @@ export const FILTER_MATRIX: Record<string, string> = {
   vivid: "1.35 -0.2 -0.15 0 0 -0.1 1.3 -0.2 0 0 -0.1 -0.2 1.3 0 0 0 0 0 1 0",
 };
 
+/** The symbol in a frame that has no photo, in the frame's own corner. */
+export function symbolSvg(el: ImageEl, deck: Deck): string {
+  if (!el.paths) return "";
+  const s = Math.min(el.w, el.h) * SYMBOL;
+  return `<svg x="${(el.w - s) / 2}" y="${(el.h - s) / 2}" width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${paint(deck, el.color, "#111")}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${cleanSvgFragment(el.paths)}</svg>`;
+}
 function imageSvg(el: ImageEl, deck: Deck): string {
-  if (!el.src) return "";
+  if (!el.src) return symbolSvg(el, deck);
   const id = `c-${el.id}`;
   const clip =
     el.mask === "circle"
@@ -218,7 +225,7 @@ export async function loadImage(src: string) {
 export const svgUrl = (svg: string) => "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
 
 /** Full slide on a canvas: art first, then text with the page's own loaded fonts. */
-async function slideCanvas(deck: Deck, slide: Slide, k: number, textFilter: (el: El) => boolean = () => true) {
+export async function slideCanvas(deck: Deck, slide: Slide, k: number, textFilter: (el: El) => boolean = () => true) {
   const r = dims(deck);
   await document.fonts?.ready;
   const canvas = document.createElement("canvas");

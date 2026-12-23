@@ -37,3 +37,27 @@ export function VisitCount(_props: { fr: boolean; className?: string }): null {
 export const ACADEMY_UNIT_PHOTOS: { src: string; alt: string; altFr: string }[] = [];
 
 export const SELLER_PHOTOS: { src: string; label: string }[] = [];
+
+/** The 3D3D site can turn a business card into a printed one that opens on a tap; this copy has no printer, so it renders nothing. */
+export function TapCard(_props: { lang: "en" | "fr"; place: "menu" | "after"; card: unknown }): null {
+  return null;
+}
+
+/** The 3D3D site can keep a person's work and brand in their free account; this copy has no accounts, so both render nothing. */
+export function KeepWork(_props: { onDevice?: boolean; className?: string; kind: string; name: string; value: unknown; valid: unknown; onLoad: unknown; pic?: unknown; lang: "en" | "fr" }): null {
+  return null;
+}
+export function KeepBrand(_props: { value: unknown; onLoad: unknown; lang: "en" | "fr" }): null {
+  return null;
+}
+
+/** Asked before a tool hands over a file. This copy never asks for anything. */
+export async function mayTake(_kind?: string): Promise<boolean> {
+  return true;
+}
+
+/** The one line that says what the tools ask for. */
+export const FREE_LINE = {
+  en: "Free, with no account and no limit.",
+  fr: "Gratuit, sans compte et sans limite.",
+};
