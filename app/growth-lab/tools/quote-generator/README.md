@@ -6,7 +6,7 @@
 
 ## What it does
 
-Create a free quote PDF locally without uploading business or client details. This page starts in quote mode with its own numbering and saved workspace. Describe the proposed work, quantities, prices, taxes and expiry date, then review the file before sharing it. The tool documents your proposal; it does not calculate 3D3D prices or record acceptance.
+Create a free quote PDF locally without uploading business or client details. This page starts in quote mode with its own numbering and saved workspace. Describe the proposed work, quantities, prices, taxes and expiry date, then review the file before sharing it. On 3d3d.ca you can also send it as a link: your customer types a name to accept it, and you get an email. The tool does not calculate 3D3D prices.
 
 ## How to use it
 

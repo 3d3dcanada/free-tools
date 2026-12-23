@@ -1,6 +1,7 @@
 import { useT, useLocale, translate } from "../../shared/locale";
 import { useEffect, useState } from "react";
 import { download, imageFile } from "../../shared/browser";
+import { SendBill } from "../../../lib/free-tools-host";
 import { DraftFiles, DropZone, ExportBar, History, useEditor } from "../../shared/kit";
 import BrandProfile from "../../shared/BrandProfile";
 import { changeLibrary } from "../../shared/projects";
@@ -748,7 +749,7 @@ export default function InvoiceGenerator({
             )}
             <p className="fine">
               {tr(
-                "Your logo and details, with no added watermark. A PDF export does not send, file or collect payment for this document.",
+                "Your logo and details, with no added watermark. A PDF stays on this device until you send it yourself.",
               )}
             </p>
           </div>
@@ -760,12 +761,13 @@ export default function InvoiceGenerator({
                   const { invoicePdf } = await import("./export");
                   download(
                     `${b.kind}-${b.number.replace(/[^a-zA-Z0-9_-]/g, "-")}.pdf`,
-                    await invoicePdf(b),
+                    await invoicePdf({ ...b, design }),
                     "application/pdf",
                   );
                 },
               }}
             />
+            <SendBill bill={{ ...b, design }} problem={problem} lang={locale} onProblem={() => document.getElementById("export-why")?.focus()} />
           </div>
         </div>
       </div>

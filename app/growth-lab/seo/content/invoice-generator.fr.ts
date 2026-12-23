@@ -9,7 +9,7 @@ export default {
   headline: "Un travail clair, une facture claire.",
   summary: "Préparez une facture avec vos coordonnées et les prix convenus.",
   answer:
-    "Créez gratuitement une facture PDF dans votre navigateur sans téléverser les coordonnées de votre entreprise ou de vos clients. Ajoutez articles, logo, devise et taxes canadiennes modifiables, puis vérifiez les totaux. Les données enregistrées restent sur cet appareil. Exportez une sauvegarde: l’outil ne transmet pas les factures, n’encaisse pas et ne remplace pas votre comptabilité.",
+    "Créez gratuitement une facture PDF dans votre navigateur sans téléverser les coordonnées de votre entreprise ou de vos clients. Ajoutez articles, logo, devise et taxes canadiennes modifiables, puis vérifiez les totaux. Les données enregistrées restent sur cet appareil. Votre client préfère son téléphone? Sur 3d3d.ca, Envoyer un lien crée une page privée et vous montre quand elle est ouverte. L’outil n’encaisse pas et ne remplace pas votre comptabilité.",
   steps: [
     "Remplacez les exemples par les coordonnées réelles de l’entreprise et du client. Choisissez le numéro, la date d’émission et l’échéance éventuelle. Ajoutez votre logo au besoin et vérifiez que le destinataire peut identifier le travail et vous joindre.",
     "Décrivez chaque produit ou service avec sa quantité et son prix unitaire. Choisissez la devise avant les montants. Vérifiez les taxes associées à chaque article au lieu de supposer que toutes les lignes d’une facture mixte suivent le même traitement.",
@@ -69,7 +69,7 @@ export default {
     },
     {
       q: "Le téléchargement envoie-t-il la facture?",
-      a: "Non. Il crée un PDF sur votre appareil. Vérifiez-le, gardez une copie et transmettez-le vous-même par le canal convenu avec le destinataire.",
+      a: "Non. Il crée un PDF sur votre appareil. Envoyez le fichier vous-même, ou sur 3d3d.ca appuyez sur Envoyer un lien : la facture devient une page privée gardée deux ans, et vous voyez quand votre client l’ouvre. Il faut un compte gratuit.",
     },
   ],
   service: { label: "Créer un parcours d’entreprise avec 3D3D", path: "/software-development" },

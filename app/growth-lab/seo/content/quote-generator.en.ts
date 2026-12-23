@@ -9,7 +9,7 @@ export default {
   headline: "Make the proposed work easy to understand.",
   summary: "Describe the scope and prices before the job begins.",
   answer:
-    "Create a free quote PDF locally without uploading business or client details. This page starts in quote mode with its own numbering and saved workspace. Describe the proposed work, quantities, prices, taxes and expiry date, then review the file before sharing it. The tool documents your proposal; it does not calculate 3D3D prices or record acceptance.",
+    "Create a free quote PDF locally without uploading business or client details. This page starts in quote mode with its own numbering and saved workspace. Describe the proposed work, quantities, prices, taxes and expiry date, then review the file before sharing it. On 3d3d.ca you can also send it as a link: your customer types a name to accept it, and you get an email. The tool does not calculate 3D3D prices.",
   steps: [
     "Confirm that the document type is Quote and replace the sample parties with the real business and client. Choose a number and issue date. Add an expiry date when it is part of your offer, keeping it on or after the issue date.",
     "Break the proposed work into clear line items. State quantities and unit prices in the chosen currency. Use descriptions that connect the price to a deliverable, and avoid mixing an optional extra into the committed total without explaining it.",

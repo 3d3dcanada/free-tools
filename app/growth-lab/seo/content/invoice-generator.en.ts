@@ -9,7 +9,7 @@ export default {
   headline: "Clear work. Clear paperwork.",
   summary: "Prepare an invoice using your own business details and agreed prices.",
   answer:
-    "Create a free invoice PDF in your browser without uploading client or business information. Add line items, your logo, currency and editable Canadian tax lines, then review the totals before downloading. Saved clients and items stay on this device. Export a backup for your records; this tool does not send invoices, collect payment or replace bookkeeping.",
+    "Create a free invoice PDF in your browser without uploading client or business information. Add line items, your logo, currency and editable Canadian tax lines, then review the totals before downloading. Saved clients and items stay on this device. Want your customer to open it on a phone? On 3d3d.ca, Send as a Link makes a private page and shows you when it was opened. It does not collect payment or replace bookkeeping.",
   steps: [
     "Replace the sample business and client details with the actual parties. Choose an invoice number, issue date and any due date. Add your own logo if needed, and check that the contact information is sufficient for the recipient to identify the work.",
     "Describe each product or service with its quantity and unit price. Choose the currency before entering amounts. Review which tax lines apply to each item rather than assuming that every item in a mixed invoice has the same treatment.",
@@ -69,7 +69,7 @@ export default {
     },
     {
       q: "Will downloading send the invoice?",
-      a: "No. It creates a PDF on your device. Review it, retain a copy and send it yourself through the channel agreed with the recipient.",
+      a: "No. It creates a PDF on your device. Send the file yourself, or on 3d3d.ca press Send as a Link: that saves the invoice as a private page for two years, and shows you when your customer opens it. It needs a free account.",
     },
   ],
   service: { label: "Build a business workflow with 3D3D", path: "/software-development" },

@@ -6,7 +6,7 @@
 
 ## What it does
 
-Create a free invoice PDF in your browser without uploading client or business information. Add line items, your logo, currency and editable Canadian tax lines, then review the totals before downloading. Saved clients and items stay on this device. Export a backup for your records; this tool does not send invoices, collect payment or replace bookkeeping.
+Create a free invoice PDF in your browser without uploading client or business information. Add line items, your logo, currency and editable Canadian tax lines, then review the totals before downloading. Saved clients and items stay on this device. Want your customer to open it on a phone? On 3d3d.ca, Send as a Link makes a private page and shows you when it was opened. It does not collect payment or replace bookkeeping.
 
 ## How to use it
 

@@ -9,7 +9,7 @@ export default {
   headline: "Une proposition facile à comprendre.",
   summary: "Présentez le travail prévu et son prix avant de commencer.",
   answer:
-    "Créez gratuitement un devis PDF local sans téléverser les coordonnées de votre entreprise ou du client. Cette page ouvre le mode devis avec sa propre numérotation et son espace enregistré. Décrivez le travail, les quantités, les prix, les taxes et l’échéance. L’outil présente votre proposition; il ne fixe pas les prix de 3D3D et n’enregistre pas l’acceptation.",
+    "Créez gratuitement un devis PDF local sans téléverser les coordonnées de votre entreprise ou du client. Cette page ouvre le mode devis avec sa propre numérotation et son espace enregistré. Décrivez le travail, les quantités, les prix, les taxes et l’échéance. Sur 3d3d.ca, vous pouvez aussi l’envoyer par lien : votre client tape son nom pour l’accepter et vous recevez un courriel. L’outil ne fixe pas les prix de 3D3D.",
   steps: [
     "Vérifiez le type Devis et remplacez les exemples par les parties réelles. Choisissez le numéro et la date d’émission. Ajoutez une date d’expiration si elle fait partie de l’offre, sans la placer avant la date d’émission.",
     "Découpez le travail proposé en articles compréhensibles. Indiquez quantités et prix unitaires dans la devise choisie. Reliez chaque prix à un livrable et évitez d’inclure une option dans le total sans expliquer son statut.",

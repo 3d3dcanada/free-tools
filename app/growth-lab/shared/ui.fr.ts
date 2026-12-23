@@ -558,8 +558,8 @@ export const frenchUi: Record<string, string> = {
   "Not recorded": "Non renseigné",
   Balance: "Solde",
   "Not calculated": "Non calculé",
-  "Your logo and details, with no added watermark. A PDF export does not send, file or collect payment for this document.":
-    "Votre logo et vos coordonnées, sans filigrane ajouté. L’export PDF n’envoie ni ne dépose le document et n’encaisse aucun paiement.",
+  "Your logo and details, with no added watermark. A PDF stays on this device until you send it yourself.":
+    "Votre logo et vos coordonnées, sans filigrane ajouté. Un PDF reste sur cet appareil jusqu’à ce que vous l’envoyiez vous-même.",
   "edge margin": "marge au bord",
   "Mesh analysis exceeded 20 seconds. Simplify the model.":
     "L’analyse du maillage a dépassé 20 secondes. Simplifiez le modèle.",
